@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swift Store</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<script src="script.js"></script>
+<body>
+
+<!-- ================= TOP BAR ================= -->
+
+<div class="top-bar">
+    🚚 Free Shipping on Orders Above ₹999 | 📞 +91 9876543210 
+</div>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+    <div class="logo">
+        Swift<span>Store</span>
+    </div>
+
+    <nav>
+
+        <a href="#">Home</a>
+        <a href="products.html">Products</a>
+        <a href="categories.html">Categories</a>
+        <a href="deals.html">Deals</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+
+    </nav>
+
+    <div class="search">
+
+    <input
+        type="text"
+        placeholder="Search Products"
+        aria-label="Search Products">
+
+    <button type="submit" aria-label="Search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+    </button>
+
+</div>
+
+    <div class="icons">
+
+        <i class="fa-regular fa-heart"></i>
+
+        <a href="cart.html">
+    <i class="fa-solid fa-cart-shopping"></i>
+</a>
+
+        <a href="login.html" class="login">
+            Login
+        </a>
+
+    </div>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="left">
+
+        <h1>
+
+            Shop Smart
+            <br>
+
+            Shop Better
+
+        </h1>
+
+        <p>
+
+            Discover premium quality products
+            at amazing prices.
+
+            Fast Delivery.
+
+            Easy Returns.
+
+            Trusted Shopping.
+
+        </p>
+
+        <button>
+
+            Shop Now
+
+        </button>
+
+    </div>
+
+    <div class="right">
+
+        <img src="https://picsum.photos/600/450?shopping"
+             alt="Shopping">
+
+    </div>
+
+</section>
+
+<!-- ================= CATEGORIES ================= -->
+
+<section class="categories">
+
+    <h2>
+
+        Shop By Categories
+
+    </h2>
+
+    <div class="category-box">
+
+        <div class="card">
+
+            <img src="https://picsum.photos/300?mobile"
+                 alt="Mobile">
+
+            <h3>Mobiles</h3>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://picsum.photos/300?laptop"
+                 alt="Laptop">
+
+            <h3>Laptops</h3>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://picsum.photos/300?watch"
+                 alt="Watch">
+
+            <h3>Smart Watch</h3>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://picsum.photos/300?fashion"
+                 alt="Fashion">
+
+            <h3>Fashion</h3>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Part 2 starts here -->
+ <!-- ================= FEATURED PRODUCTS ================= -->
+
+<section class="products">
+
+    <h2>Featured Products</h2>
+
+    <div class="product-container">
+
+        <div class="product-card">
+
+            <span class="badge">Sale</span>
+
+            <img src="https://picsum.photos/300?phone" alt="Phone">
+
+            <h3>iPhone 15</h3>
+
+            <div class="stars">
+                ⭐⭐⭐⭐⭐
+            </div>
+
+            <p class="price">
+                ₹79,999
+            </p>
+
+            <button>Add To Cart</button>
+
+        </div>
+
+        <div class="product-card">
+
+            <span class="badge">New</span>
+
+            <img src="https://picsum.photos/300?laptop" alt="Laptop">
+
+            <h3>Gaming Laptop</h3>
+
+            <div class="stars">
+                ⭐⭐⭐⭐☆
+            </div>
+
+            <p class="price">
+                ₹69,999
+            </p>
+
+            <button>Add To Cart</button>
+
+        </div>
+
+        <div class="product-card">
+
+            <span class="badge">20% OFF</span>
+
+            <img src="https://picsum.photos/300?watch" alt="Watch">
+
+            <h3>Smart Watch</h3>
+
+            <div class="stars">
+                ⭐⭐⭐⭐⭐
+            </div>
+
+            <p class="price">
+                ₹3,999
+            </p>
+
+            <button>Add To Cart</button>
+
+        </div>
+
+        <div class="product-card">
+
+            <span class="badge">Best</span>
+
+            <img src="https://picsum.photos/300?headphones" alt="Headphone">
+
+            <h3>Wireless Headphones</h3>
+
+            <div class="stars">
+                ⭐⭐⭐⭐☆
+            </div>
+
+            <p class="price">
+                ₹2,499
+            </p>
+
+            <button>Add To Cart</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= NEW ARRIVALS ================= -->
+
+<section class="products">
+
+    <h2>New Arrivals</h2>
+
+    <div class="product-container">
+
+        <div class="product-card">
+
+            <img src="https://picsum.photos/300?camera" alt="Camera">
+
+            <h3>DSLR Camera</h3>
+
+            <p class="price">₹42,999</p>
+
+            <button>Buy Now</button>
+
+        </div>
+
+        <div class="product-card">
+
+            <img src="https://picsum.photos/300?bag" alt="Bag">
+
+            <h3>Travel Bag</h3>
+
+            <p class="price">₹1,999</p>
+
+            <button>Buy Now</button>
+
+        </div>
+
+        <div class="product-card">
+
+            <img src="https://picsum.photos/300?shoes" alt="Shoes">
+
+            <h3>Sports Shoes</h3>
+
+            <p class="price">₹2,999</p>
+
+            <button>Buy Now</button>
+
+        </div>
+
+        <div class="product-card">
+
+            <img src="https://picsum.photos/300?keyboard" alt="Keyboard">
+
+            <h3>Mechanical Keyboard</h3>
+
+            <p class="price">₹4,999</p>
+
+            <button>Buy Now</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= OFFER ================= -->
+
+<section class="offer">
+
+    <div class="offer-text">
+
+        <h1>Summer Sale</h1>
+
+        <h2>Up To 50% OFF</h2>
+
+        <p>
+
+            Grab your favourite products at unbelievable prices.
+
+            Limited Time Offer.
+
+        </p>
+
+        <button>Shop Deals</button>
+
+    </div>
+
+    <div class="offer-image">
+
+        <img src="https://picsum.photos/600/400?sale"
+             alt="Sale">
+
+    </div>
+
+</section>
+
+<!-- ================= CUSTOMER REVIEWS ================= -->
+
+<section class="reviews">
+
+    <h2>Customer Reviews</h2>
+
+    <div class="review-container">
+
+        <div class="review-card">
+
+            <h3>Rahul</h3>
+
+            <p>
+                ⭐⭐⭐⭐⭐
+            </p>
+
+            <p>
+                Amazing products and fast delivery.
+            </p>
+
+        </div>
+
+        <div class="review-card">
+
+            <h3>Priya</h3>
+
+            <p>
+                ⭐⭐⭐⭐⭐
+            </p>
+
+            <p>
+                Excellent customer support.
+            </p>
+
+        </div>
+
+        <div class="review-card">
+
+            <h3>Kiran</h3>
+
+            <p>
+                ⭐⭐⭐⭐☆
+            </p>
+
+            <p>
+                Great shopping experience.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+
+<section class="newsletter">
+
+    <h2>Subscribe to our Newsletter</h2>
+
+    <p>
+
+        Get updates about new arrivals and exclusive offers.
+
+    </p>
+
+    <input type="email"
+           placeholder="Enter Your Email">
+
+    <button>
+
+        Subscribe
+
+    </button>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-box">
+
+        <h2>SwiftStore</h2>
+
+        <p>
+
+            Your trusted online shopping destination.
+
+        </p>
+
+    </div>
+
+    <div class="footer-box">
+
+        <h3>Quick Links</h3>
+
+        <a href="#">Home</a>
+
+        <a href="#">Products</a>
+
+        <a href="#">About</a>
+
+        <a href="#">Contact</a>
+
+    </div>
+
+    <div class="footer-box">
+
+        <h3>Customer Service</h3>
+
+        <a href="#">Privacy Policy</a>
+
+        <a href="#">Returns</a>
+
+        <a href="#">FAQ</a>
+
+    </div>
+
+    <div class="footer-box">
+
+        <h3>Follow Us</h3>
+
+        <a href="#">Facebook</a>
+
+        <a href="#">Instagram</a>
+
+        <a href="#">Twitter</a>
+
+    </div>
+
+</footer>
+
+<div class="copyright">
+
+    © 2026 SwiftStore | All Rights Reserved.
+
+</div>
+ 
+</body>
+</html>

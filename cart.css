@@ -1,0 +1,664 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#333;
+    line-height:1.6;
+}
+
+a{
+    text-decoration:none;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+/* ==========================
+   TOP BAR
+========================== */
+
+.top-bar{
+    background:#2563eb;
+    color:#fff;
+    text-align:center;
+    padding:10px;
+    font-size:14px;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+header{
+    background:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 6%;
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:700;
+    color:#2563eb;
+}
+
+.logo span{
+    color:#f97316;
+}
+
+nav{
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    color:#333;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#2563eb;
+}
+
+.icons{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.icons i{
+    font-size:20px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.icons i:hover{
+    color:#2563eb;
+}
+
+.login-btn{
+    background:#2563eb;
+    color:#fff;
+    padding:10px 22px;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.login-btn:hover{
+    background:#1d4ed8;
+}
+
+/* ==========================
+   BREADCRUMB
+========================== */
+
+.breadcrumb{
+    background:#eef4ff;
+    padding:18px 6%;
+    font-size:15px;
+}
+
+.breadcrumb span{
+    color:#2563eb;
+    font-weight:600;
+}
+
+/* ==========================
+   CART SECTION
+========================== */
+
+.cart{
+    padding:60px 6%;
+}
+
+.cart h2{
+    text-align:center;
+    font-size:36px;
+    color:#2563eb;
+    margin-bottom:40px;
+}
+
+/* ==========================
+   CART TABLE
+========================== */
+
+.cart-table{
+    overflow-x:auto;
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.cart-table table{
+    width:100%;
+    border-collapse:collapse;
+    min-width:900px;
+}
+
+.cart-table th{
+    background:#2563eb;
+    color:#fff;
+    padding:18px;
+    text-align:center;
+    font-size:16px;
+}
+
+.cart-table td{
+    padding:20px;
+    text-align:center;
+    border-bottom:1px solid #eee;
+    vertical-align:middle;
+}
+
+.cart-table tr:hover{
+    background:#f8fbff;
+}
+
+.cart-table img{
+    width:100px;
+    height:100px;
+    object-fit:cover;
+    margin:auto;
+    border-radius:10px;
+    border:1px solid #ddd;
+}
+
+.cart-table td:nth-child(2){
+    font-weight:600;
+    min-width:180px;
+}
+
+.cart-table td:nth-child(3),
+.cart-table td:nth-child(5){
+    color:#2563eb;
+    font-weight:700;
+    font-size:18px;
+}
+
+/* ==========================
+   QUANTITY BOX
+========================== */
+
+.qty-box{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:130px;
+    margin:auto;
+    border:2px solid #ddd;
+    border-radius:30px;
+    overflow:hidden;
+}
+
+.qty-box button{
+    width:40px;
+    height:40px;
+    border:none;
+    background:#2563eb;
+    color:#fff;
+    cursor:pointer;
+    font-size:18px;
+    transition:.3s;
+}
+
+.qty-box button:hover{
+    background:#1d4ed8;
+}
+
+.qty-box input{
+    width:50px;
+    height:40px;
+    border:none;
+    outline:none;
+    text-align:center;
+    font-size:16px;
+    font-weight:600;
+}
+
+/* ==========================
+   REMOVE BUTTON
+========================== */
+
+.remove-btn{
+    width:45px;
+    height:45px;
+    border:none;
+    background:#ef4444;
+    color:#fff;
+    border-radius:50%;
+    cursor:pointer;
+    transition:.3s;
+    font-size:16px;
+}
+
+.remove-btn:hover{
+    background:#dc2626;
+    transform:scale(1.1);
+}
+
+/* ==========================
+   CART SUMMARY SECTION
+========================== */
+
+.cart-summary{
+    padding:60px 6%;
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:40px;
+    align-items:start;
+}
+
+/* ==========================
+   COUPON BOX
+========================== */
+
+.coupon{
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.coupon h3{
+    font-size:28px;
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+.coupon-box{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.coupon-box input{
+    flex:1;
+    min-width:220px;
+    padding:15px;
+    border:2px solid #ddd;
+    border-radius:8px;
+    outline:none;
+    font-size:16px;
+    transition:.3s;
+}
+
+.coupon-box input:focus{
+    border-color:#2563eb;
+}
+
+.coupon-box button{
+    background:#2563eb;
+    color:#fff;
+    border:none;
+    padding:15px 30px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+.coupon-box button:hover{
+    background:#1d4ed8;
+}
+
+/* ==========================
+   CART SUMMARY
+========================== */
+
+.summary{
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.summary h3{
+    font-size:28px;
+    color:#2563eb;
+    margin-bottom:25px;
+}
+
+.summary table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.summary table tr{
+    border-bottom:1px solid #eee;
+}
+
+.summary table td{
+    padding:15px 0;
+    font-size:17px;
+}
+
+.summary table td:last-child{
+    text-align:right;
+    font-weight:600;
+}
+
+.grand-total td{
+    font-size:22px;
+    color:#2563eb;
+    font-weight:700;
+    padding-top:20px;
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+
+.checkout-btn{
+    display:block;
+    width:100%;
+    text-align:center;
+    margin-top:30px;
+    background:#2563eb;
+    color:#fff;
+    padding:16px;
+    border-radius:10px;
+    font-size:18px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.checkout-btn:hover{
+    background:#1d4ed8;
+    transform:translateY(-3px);
+}
+
+.continue-btn{
+    display:block;
+    width:100%;
+    text-align:center;
+    margin-top:15px;
+    background:#f97316;
+    color:#fff;
+    padding:16px;
+    border-radius:10px;
+    font-size:18px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.continue-btn:hover{
+    background:#ea580c;
+    transform:translateY(-3px);
+}
+
+.checkout-btn i,
+.continue-btn i{
+    margin-right:8px;
+}
+
+/* ==========================
+   NEWSLETTER
+========================== */
+
+.newsletter{
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+    color:#fff;
+    text-align:center;
+    padding:70px 20px;
+}
+
+.newsletter h2{
+    font-size:36px;
+    margin-bottom:15px;
+}
+
+.newsletter p{
+    font-size:18px;
+    color:#e5e7eb;
+    margin-bottom:30px;
+}
+
+.newsletter form{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.newsletter input{
+    width:380px;
+    max-width:100%;
+    padding:15px 20px;
+    border:none;
+    border-radius:30px;
+    outline:none;
+    font-size:16px;
+}
+
+.newsletter button{
+    background:#f97316;
+    color:#fff;
+    border:none;
+    padding:15px 30px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.newsletter button:hover{
+    background:#ea580c;
+    transform:translateY(-3px);
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+    background:#111827;
+    color:#fff;
+    padding:60px 6%;
+}
+
+.footer-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:35px;
+}
+
+.footer-box h3{
+    margin-bottom:20px;
+    font-size:22px;
+}
+
+.footer-box p{
+    color:#d1d5db;
+    line-height:1.8;
+}
+
+.footer-box a{
+    display:block;
+    color:#d1d5db;
+    margin:10px 0;
+    transition:.3s;
+}
+
+.footer-box a:hover{
+    color:#fff;
+    padding-left:8px;
+}
+
+.footer-box i{
+    color:#2563eb;
+    margin-right:8px;
+}
+
+/* ==========================
+   COPYRIGHT
+========================== */
+
+.copyright{
+    background:#000;
+    color:#fff;
+    text-align:center;
+    padding:18px;
+    font-size:15px;
+}
+
+/* ==========================
+   RESPONSIVE DESIGN
+========================== */
+
+@media(max-width:992px){
+
+    header{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .cart-summary{
+        grid-template-columns:1fr;
+    }
+
+    .coupon,
+    .summary{
+        width:100%;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .logo{
+        font-size:28px;
+    }
+
+    nav{
+        gap:15px;
+    }
+
+    nav a{
+        font-size:15px;
+    }
+
+    .cart{
+        padding:40px 4%;
+    }
+
+    .cart h2{
+        font-size:30px;
+    }
+
+    .cart-table table{
+        min-width:700px;
+    }
+
+    .coupon-box{
+        flex-direction:column;
+    }
+
+    .coupon-box input,
+    .coupon-box button{
+        width:100%;
+    }
+
+    .newsletter h2{
+        font-size:28px;
+    }
+
+    .newsletter form{
+        flex-direction:column;
+    }
+
+    .newsletter input,
+    .newsletter button{
+        width:100%;
+    }
+
+    .footer-container{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+}
+
+@media(max-width:480px){
+
+    .top-bar{
+        font-size:12px;
+        padding:8px;
+    }
+
+    header{
+        padding:15px;
+    }
+
+    .logo{
+        font-size:24px;
+    }
+
+    nav{
+        flex-direction:column;
+        align-items:center;
+        gap:10px;
+    }
+
+    .icons{
+        gap:12px;
+    }
+
+    .cart h2{
+        font-size:24px;
+    }
+
+    .cart-table img{
+        width:70px;
+        height:70px;
+    }
+
+    .qty-box{
+        width:110px;
+    }
+
+    .qty-box button{
+        width:35px;
+        height:35px;
+    }
+
+    .qty-box input{
+        width:40px;
+        height:35px;
+    }
+
+    .summary h3,
+    .coupon h3{
+        font-size:24px;
+    }
+
+    .checkout-btn,
+    .continue-btn{
+        font-size:16px;
+        padding:14px;
+    }
+
+}
