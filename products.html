@@ -1,633 +1,591 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Products | Swift Store</title>
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Products | SwiftStore</title>
+
 
     <!-- Google Font -->
 
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-          rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
 
     <!-- Font Awesome -->
 
-    <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 
-    <link rel="stylesheet"
-          href="product.css">
+
+    <!-- Product CSS -->
+
+    <link
+        rel="stylesheet"
+        href="products.css">
 
 </head>
-<script src="script.js"></script>
+
+
 <body>
 
-<!-- ================= TOP BAR ================= -->
+
+<!-- =====================================================
+     TOP BAR
+===================================================== -->
 
 <div class="top-bar">
 
-    🚚 Free Shipping on Orders Above ₹999
+    <span>
+        🚚 Free delivery on orders above ₹999
+    </span>
+
+    <span>
+        🎁 Use code <strong>SWIFT10</strong> for 10% OFF
+    </span>
 
 </div>
 
-<!-- ================= HEADER ================= -->
 
-<header>
 
-    <div class="logo">
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
 
-        Swift<span>Store</span>
+<header class="navbar">
 
-    </div>
+    <div class="nav-container">
 
-    <nav>
 
-        <a href="index.html">Home</a>
+        <!-- LOGO -->
 
-        <a href="products.html"
-           class="active">Products</a>
+        <a
+            href="index.html"
+            class="logo">
 
-        <a href="categories.html">Categories</a>
+            Swift<span>Store</span>
 
-        <a href="about.html">About</a>
+        </a>
 
-        <a href="contact.html">Contact</a>
 
-    </nav>
+        <!-- MOBILE MENU -->
 
-    <div class="search-box">
+        <button
+            class="menu-btn"
+            id="menuBtn">
 
-        <input type="text"
-               placeholder="Search Products">
-
-        <button type="button" title="search">
-
-            <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-solid fa-bars"></i>
 
         </button>
 
-    </div>
 
-    <div class="header-icons">
+        <!-- NAVIGATION -->
 
-        <i class="fa-regular fa-heart"></i>
+        <nav
+            class="nav-links"
+            id="navLinks">
 
-        <i class="fa-solid fa-cart-shopping"></i>
+            <a href="index.html">
+                Home
+            </a>
 
-        <a href="login.html"
-           class="login-btn">
+            <a
+                href="products.html"
+                class="active">
 
-            Login
+                Products
 
-        </a>
+            </a>
+
+            <a href="categories.html">
+                Categories
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+        </nav>
+
+
+        <!-- NAV ACTIONS -->
+
+        <div class="nav-actions">
+
+
+            <!-- WISHLIST -->
+
+            <a
+                href="wishlist.html"
+                class="nav-icon">
+
+                <i class="fa-regular fa-heart"></i>
+
+                <span
+                    class="count"
+                    id="wishlistCount">
+
+                    0
+
+                </span>
+
+            </a>
+
+
+            <!-- CART -->
+
+            <a
+                href="cart.html"
+                class="nav-icon">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span
+                    class="count"
+                    id="cartCount">
+
+                    0
+
+                </span>
+
+            </a>
+
+
+            <!-- LOGIN -->
+
+            <a
+                href="login.html"
+                class="login-btn">
+
+                Login
+
+            </a>
+
+        </div>
 
     </div>
 
 </header>
 
-<!-- ================= PAGE TITLE ================= -->
 
-<section class="page-title">
 
-    <h1>
+<!-- =====================================================
+     PAGE HERO
+===================================================== -->
 
-        Our Products
+<section class="products-hero">
 
-    </h1>
+    <div class="container">
 
-    <p>
+        <div class="breadcrumb">
 
-        Choose from our latest collection.
+            <a href="index.html">
+                Home
+            </a>
 
-    </p>
+            <i class="fa-solid fa-chevron-right"></i>
+
+            <span>
+                Products
+            </span>
+
+        </div>
+
+
+        <span class="hero-small-title">
+            OUR COLLECTION
+        </span>
+
+
+        <h1>
+            Find something
+            <span>you'll love.</span>
+        </h1>
+
+
+        <p>
+
+            Explore our collection of electronics,
+            audio, fashion and everyday essentials.
+
+        </p>
+
+    </div>
 
 </section>
 
-<!-- ================= MAIN SECTION ================= -->
 
-<section class="product-section">
 
-<!-- ========= SIDEBAR ========= -->
+<!-- =====================================================
+     PRODUCTS SECTION
+===================================================== -->
 
-<aside class="sidebar">
+<section class="products-section">
 
-<h2>
+    <div class="container">
 
-Categories
 
-</h2>
+        <!-- =================================================
+             FILTER AREA
+        ================================================== -->
 
-<ul>
+        <div class="filter-area">
 
-<li>📱 Mobiles</li>
 
-<li>💻 Laptops</li>
+            <!-- SEARCH -->
 
-<li>⌚ Watches</li>
+            <div class="search-box">
 
-<li>🎧 Headphones</li>
+                <i class="fa-solid fa-magnifying-glass"></i>
 
-<li>👕 Fashion</li>
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search products...">
 
-<li>👟 Shoes</li>
+                <button
+                    id="clearSearch"
+                    class="clear-search">
 
-<li>📷 Camera</li>
+                    <i class="fa-solid fa-xmark"></i>
 
-<li>🎒 Bags</li>
+                </button>
 
-</ul>
+            </div>
 
-<h2>
 
-Price
+            <!-- SORT -->
 
-</h2>
+            <select
+                id="sortSelect"
+                class="sort-select">
 
-<label>
+                <option value="default">
+                    Sort by
+                </option>
 
-<input type="checkbox">
+                <option value="low">
+                    Price: Low to High
+                </option>
 
-Below ₹1000
+                <option value="high">
+                    Price: High to Low
+                </option>
 
-</label>
+                <option value="rating">
+                    Highest Rated
+                </option>
 
-<label>
+                <option value="name">
+                    Name A-Z
+                </option>
 
-<input type="checkbox">
+            </select>
 
-₹1000 - ₹5000
+        </div>
 
-</label>
 
-<label>
 
-<input type="checkbox">
+        <!-- =================================================
+             CATEGORY FILTERS
+        ================================================== -->
 
-₹5000 - ₹10000
+        <div class="category-filters">
 
-</label>
 
-<label>
+            <button
+                class="filter-btn active"
+                data-category="All">
 
-<input type="checkbox">
+                All Products
 
-Above ₹10000
+            </button>
 
-</label>
 
-</aside>
+            <button
+                class="filter-btn"
+                data-category="Electronics">
 
-<!-- ========= PRODUCTS ========= -->
+                <i class="fa-solid fa-mobile-screen"></i>
 
-<div class="products">
+                Electronics
 
-<!-- PRODUCT 1 -->
+            </button>
 
-<div class="card">
 
-<span class="offer">
+            <button
+                class="filter-btn"
+                data-category="Audio">
 
-20% OFF
+                <i class="fa-solid fa-headphones"></i>
 
-</span>
+                Audio
 
-<img src="https://picsum.photos/300/250?1" alt="">
+            </button>
 
-<h3>
 
-iPhone 15
+            <button
+                class="filter-btn"
+                data-category="Fashion">
 
-</h3>
+                <i class="fa-solid fa-shirt"></i>
 
-<div class="rating">
+                Fashion
 
-★★★★★
+            </button>
 
-</div>
+        </div>
 
-<p class="price">
 
-₹79,999
 
-</p>
+        <!-- =================================================
+             RESULT HEADER
+        ================================================== -->
 
-<button>
+        <div class="result-header">
 
-Add To Cart
+            <div>
 
-</button>
+                <h2>
+                    All Products
+                </h2>
 
-</div>
+                <p id="resultText">
+                    Showing products
+                </p>
 
-<!-- PRODUCT 2 -->
+            </div>
 
-<div class="card">
 
-<span class="offer">
+            <div class="view-buttons">
 
-New
+                <button
+                    class="view-btn active"
+                    id="gridView">
 
-</span>
+                    <i class="fa-solid fa-grip"></i>
 
-<img src="https://picsum.photos/300/250?2" alt="">
+                </button>
 
-<h3>
 
-Gaming Laptop
+                <button
+                    class="view-btn"
+                    id="listView">
 
-</h3>
+                    <i class="fa-solid fa-list"></i>
 
-<div class="rating">
+                </button>
 
-★★★★☆
+            </div>
 
-</div>
+        </div>
 
-<p class="price">
 
-₹69,999
 
-</p>
+        <!-- =================================================
+             PRODUCTS
+        ================================================== -->
 
-<button>
+        <div
+            class="products-grid"
+            id="productsGrid">
 
-Add To Cart
+        </div>
 
-</button>
 
-</div>
 
-<!-- PRODUCT 3 -->
+        <!-- =================================================
+             NO RESULTS
+        ================================================== -->
 
-<div class="card">
+        <div
+            class="no-results"
+            id="noResults">
 
-<span class="offer">
+            <div class="no-results-icon">
 
-30% OFF
+                <i class="fa-solid fa-box-open"></i>
 
-</span>
+            </div>
 
-<img src="https://picsum.photos/300/250?3" alt="">
-
-<h3>
-
-Smart Watch
-
-</h3>
-
-<div class="rating">
-
-★★★★★
-
-</div>
-
-<p class="price">
-
-₹4,999
-
-</p>
-
-<button>
-
-Add To Cart
-
-</button>
-
-</div>
-
-<!-- PRODUCT 4 -->
-
-<div class="card">
-
-<span class="offer">
-
-Hot
-
-</span>
-
-<img src="https://picsum.photos/300/250?4" alt="">
-
-<h3>
-
-Headphones
-
-</h3>
-
-<div class="rating">
-
-★★★★☆
-
-</div>
-
-<p class="price">
-
-₹2,499
-
-</p>
-
-<button>
-
-Add To Cart
-
-</button>
-
-</div>
-<!-- ================= PRODUCT 5 ================= -->
-
-<div class="card">
-
-    <span class="offer">
-        15% OFF
-    </span>
-
-    <img src="https://picsum.photos/300/250?5" alt="Camera">
-
-    <h3>DSLR Camera</h3>
-
-    <div class="rating">
-        ★★★★★
-    </div>
-
-    <p class="price">
-        ₹45,999
-    </p>
-
-    <button>
-        Add To Cart
-    </button>
-
-</div>
-
-<!-- ================= PRODUCT 6 ================= -->
-
-<div class="card">
-
-    <span class="offer">
-        Sale
-    </span>
-
-    <img src="https://picsum.photos/300/250?6" alt="Shoes">
-
-    <h3>Sports Shoes</h3>
-
-    <div class="rating">
-        ★★★★☆
-    </div>
-
-    <p class="price">
-        ₹2,999
-    </p>
-
-    <button>
-        Add To Cart
-    </button>
-
-</div>
-
-<!-- ================= PRODUCT 7 ================= -->
-
-<div class="card">
-
-    <span class="offer">
-        Best
-    </span>
-
-    <img src="https://picsum.photos/300/250?7" alt="Bag">
-
-    <h3>Travel Backpack</h3>
-
-    <div class="rating">
-        ★★★★★
-    </div>
-
-    <p class="price">
-        ₹1,999
-    </p>
-
-    <button>
-        Add To Cart
-    </button>
-
-</div>
-
-<!-- ================= PRODUCT 8 ================= -->
-
-<div class="card">
-
-    <span class="offer">
-        New
-    </span>
-
-    <img src="https://picsum.photos/300/250?8" alt="Speaker">
-
-    <h3>Bluetooth Speaker</h3>
-
-    <div class="rating">
-        ★★★★☆
-    </div>
-
-    <p class="price">
-        ₹3,499
-    </p>
-
-    <button>
-        Add To Cart
-    </button>
-
-</div>
-
-<!-- ================= PRODUCT 9 ================= -->
-
-<div class="card">
-
-    <span class="offer">
-        40% OFF
-    </span>
-
-    <img src="https://picsum.photos/300/250?9" alt="Keyboard">
-
-    <h3>Mechanical Keyboard</h3>
-
-    <div class="rating">
-        ★★★★★
-    </div>
-
-    <p class="price">
-        ₹4,499
-    </p>
-
-    <button>
-        Add To Cart
-    </button>
-
-</div>
-
-<!-- ================= PRODUCT 10 ================= -->
-
-<div class="card">
-
-    <span class="offer">
-        Sale
-    </span>
-
-    <img src="https://picsum.photos/300/250?10" alt="Mouse">
-
-    <h3>Gaming Mouse</h3>
-
-    <div class="rating">
-        ★★★★☆
-    </div>
-
-    <p class="price">
-        ₹1,299
-    </p>
-
-    <button>
-        Add To Cart
-    </button>
-
-</div>
-
-<!-- ================= PRODUCT 11 ================= -->
-
-<div class="card">
-
-    <span class="offer">
-        New
-    </span>
-
-    <img src="https://picsum.photos/300/250?11" alt="Tablet">
-
-    <h3>Android Tablet</h3>
-
-    <div class="rating">
-        ★★★★★
-    </div>
-
-    <p class="price">
-        ₹18,999
-    </p>
-
-    <button>
-        Add To Cart
-    </button>
-
-</div>
-
-<!-- ================= PRODUCT 12 ================= -->
-
-<div class="card">
-
-    <span class="offer">
-        25% OFF
-    </span>
-
-    <img src="https://picsum.photos/300/250?12" alt="Fashion">
-
-    <h3>Men's Jacket</h3>
-
-    <div class="rating">
-        ★★★★☆
-    </div>
-
-    <p class="price">
-        ₹2,799
-    </p>
-
-    <button>
-        Add To Cart
-    </button>
-
-</div>
-
-</div>
-
-<!-- ================= PAGINATION ================= -->
-
-<div class="pagination">
-
-    <a href="#" class="active">1</a>
-
-    <a href="#">2</a>
-
-    <a href="#">3</a>
-
-    <a href="#">Next →</a>
-
-</div>
-
-</section>
-
-<!-- ================= NEWSLETTER ================= -->
-
-<section class="newsletter">
-
-    <h2>Subscribe to Our Newsletter</h2>
-
-    <p>Get updates on new arrivals and exclusive offers.</p>
-
-    <form>
-
-        <input type="email" placeholder="Enter your email">
-
-        <button type="submit">
-
-            Subscribe
-
-        </button>
-
-    </form>
-
-</section>
-
-<!-- ================= FOOTER ================= -->
-
-<footer>
-
-    <div class="footer-container">
-
-        <div class="footer-box">
-
-            <h3>Swift Store</h3>
+            <h2>
+                No products found
+            </h2>
 
             <p>
-                Your trusted online shopping destination.
+                Try changing your search or category.
             </p>
 
-        </div>
+            <button
+                id="resetFilters"
+                class="reset-btn">
 
-        <div class="footer-box">
+                Reset Filters
 
-            <h3>Quick Links</h3>
-
-            <a href="index.html">Home</a>
-            <a href="products.html">Products</a>
-            <a href="about.html">About</a>
-            <a href="contact.html">Contact</a>
+            </button>
 
         </div>
 
-        <div class="footer-box">
+    </div>
 
-            <h3>Customer Support</h3>
+</section>
 
-            <a href="#">Help Center</a>
-            <a href="#">Returns</a>
-            <a href="#">Privacy Policy</a>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="footer">
+
+    <div class="container">
+
+
+        <div class="footer-grid">
+
+
+            <!-- ABOUT -->
+
+            <div class="footer-about">
+
+                <a
+                    href="index.html"
+                    class="logo">
+
+                    Swift<span>Store</span>
+
+                </a>
+
+                <p>
+
+                    Your modern online shopping destination
+                    for electronics, fashion, audio and more.
+
+                </p>
+
+
+                <div class="social-icons">
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SHOP -->
+
+            <div>
+
+                <h3>
+                    Shop
+                </h3>
+
+                <a href="products.html">
+                    All Products
+                </a>
+
+                <a href="categories.html">
+                    Categories
+                </a>
+
+                <a href="wishlist.html">
+                    Wishlist
+                </a>
+
+                <a href="cart.html">
+                    Cart
+                </a>
+
+            </div>
+
+
+            <!-- COMPANY -->
+
+            <div>
+
+                <h3>
+                    Company
+                </h3>
+
+                <a href="about.html">
+                    About Us
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+                <a href="#">
+                    Privacy Policy
+                </a>
+
+                <a href="#">
+                    Terms
+                </a>
+
+            </div>
+
+
+            <!-- SUPPORT -->
+
+            <div>
+
+                <h3>
+                    Support
+                </h3>
+
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                    +91 9876543210
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    support@swiftstore.com
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Tirupati, Andhra Pradesh
+                </p>
+
+            </div>
 
         </div>
 
-        <div class="footer-box">
 
-            <h3>Follow Us</h3>
+        <div class="copyright">
 
-            <a href="#"><i class="fa-brands fa-facebook"></i> Facebook</a>
-
-            <a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a>
-
-            <a href="#"><i class="fa-brands fa-x-twitter"></i> X</a>
+            © <span id="year"></span>
+            SwiftStore.
+            All Rights Reserved.
 
         </div>
 
@@ -635,18 +593,14 @@ Add To Cart
 
 </footer>
 
-<div class="copyright">
-
-    © 2026 Swift Store. All Rights Reserved.
-
-</div>
 
 
-</div>
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
 
-</section>
+<script src="store.js"></script>
 
 </body>
 
 </html>
-

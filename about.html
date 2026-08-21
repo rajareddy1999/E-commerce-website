@@ -1,253 +1,992 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us | Swift Store</title>
 
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>About Us | SwiftStore</title>
+
+    <!-- Google Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
 
     <!-- Font Awesome -->
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 
-    <link rel="stylesheet" href="about.css">
+    <!-- About CSS -->
+    <link
+        rel="stylesheet"
+        href="about.css">
+
 </head>
-<script src="script.js"></script>
+
+
 <body>
 
-<!-- ================= TOP BAR ================= -->
+
+<!-- =====================================================
+     TOP BAR
+===================================================== -->
 
 <div class="top-bar">
-    🚚 Free Shipping on Orders Above ₹999 | 📞 +91 9876543210
+
+    <span>
+        🚚 Free Shipping on Orders Above ₹999
+    </span>
+
+    <span>
+        🎁 Use Code <strong>SWIFT10</strong> & Save 10%
+    </span>
+
 </div>
 
-<!-- ================= HEADER ================= -->
 
-<header>
 
-    <div class="logo">
-        Swift<span>Store</span>
-    </div>
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
 
-    <nav>
+<header class="navbar">
 
-        <a href="index.html">Home</a>
-        <a href="products.html">Products</a>
-        <a href="categories.html">Categories</a>
-        <a href="about.html" class="active">About</a>
-        <a href="contact.html">Contact</a>
+    <div class="nav-container">
 
-    </nav>
 
-    <div class="icons">
+        <!-- LOGO -->
 
-        <a href="wishlist.html">
-            <i class="fa-regular fa-heart"></i>
+        <a
+            href="index.html"
+            class="logo">
+
+            Swift<span>Store</span>
+
         </a>
 
-        <a href="cart.html">
-            <i class="fa-solid fa-cart-shopping"></i>
-        </a>
 
-        <a href="login.html" class="login-btn">
-            Login
-        </a>
+        <!-- MOBILE MENU -->
+
+        <button
+            class="menu-btn"
+            id="menuBtn">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+
+        <!-- NAVIGATION -->
+
+        <nav
+            class="nav-links"
+            id="navLinks">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="products.html">
+                Products
+            </a>
+
+            <a href="categories.html">
+                Categories
+            </a>
+
+            <a
+                href="about.html"
+                class="active">
+
+                About
+
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+        </nav>
+
+
+        <!-- ACTIONS -->
+
+        <div class="nav-actions">
+
+
+            <!-- WISHLIST -->
+
+            <a
+                href="wishlist.html"
+                class="nav-icon">
+
+                <i class="fa-solid fa-heart"></i>
+
+                <span
+                    class="count"
+                    id="wishlistCount">
+
+                    0
+
+                </span>
+
+            </a>
+
+
+            <!-- CART -->
+
+            <a
+                href="cart.html"
+                class="nav-icon">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span
+                    class="count"
+                    id="cartCount">
+
+                    0
+
+                </span>
+
+            </a>
+
+
+            <!-- LOGIN -->
+
+            <a
+                href="login.html"
+                class="login-btn">
+
+                Login
+
+            </a>
+
+        </div>
 
     </div>
 
 </header>
 
-<!-- ================= HERO ================= -->
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
 
 <section class="about-hero">
 
-    <h1>About Swift Store</h1>
+    <div class="container">
 
-    <p>
-        Your trusted destination for quality products, affordable prices,
-        and an exceptional online shopping experience.
-    </p>
+        <div class="about-hero-content">
 
-</section>
 
-<!-- ================= OUR STORY ================= -->
+            <div class="hero-text">
 
-<section class="about-section">
+                <span class="hero-label">
+                    ABOUT SWIFTSTORE
+                </span>
 
-    <div class="about-image">
 
-        <img src="https://picsum.photos/600/450?shopping-store"
-             alt="About Swift Store">
+                <h1>
+
+                    Shopping made
+                    <span>simple.</span>
+
+                </h1>
+
+
+                <p>
+
+                    We are building a modern shopping
+                    experience where great products,
+                    simple design and reliable service
+                    come together.
+
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <a
+                        href="products.html"
+                        class="primary-btn">
+
+                        Start Shopping
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+
+                    <a
+                        href="contact.html"
+                        class="secondary-btn">
+
+                        Contact Us
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- HERO VISUAL -->
+
+            <div class="hero-visual">
+
+
+                <div class="visual-circle">
+
+                    <i class="fa-solid fa-bag-shopping"></i>
+
+                </div>
+
+
+                <div class="visual-card visual-one">
+
+                    <i class="fa-solid fa-truck-fast"></i>
+
+                    <div>
+
+                        <strong>
+                            Fast Delivery
+                        </strong>
+
+                        <small>
+                            At your doorstep
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="visual-card visual-two">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <div>
+
+                        <strong>
+                            Secure Shopping
+                        </strong>
+
+                        <small>
+                            Safe & reliable
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="visual-card visual-three">
+
+                    <i class="fa-solid fa-star"></i>
+
+                    <div>
+
+                        <strong>
+                            Quality Products
+                        </strong>
+
+                        <small>
+                            Carefully selected
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
 
     </div>
 
-    <div class="about-content">
+</section>
 
-        <h2>Our Story</h2>
 
-        <p>
-            Swift Store was established with a simple goal—to make online
-            shopping easy, secure, and enjoyable for everyone. We provide
-            a wide range of quality products, including electronics,
-            fashion, home essentials, accessories, and much more.
-        </p>
 
-        <p>
-            We believe that every customer deserves premium products,
-            transparent pricing, fast delivery, and excellent customer
-            service. Our dedicated team works every day to ensure a smooth
-            and satisfying shopping experience.
-        </p>
+<!-- =====================================================
+     STATS
+===================================================== -->
 
-        <a href="products.html">
-            <button>Explore Products</button>
-        </a>
+<section class="stats-section">
+
+    <div class="container">
+
+        <div class="stats-grid">
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+
+                    <i class="fa-solid fa-users"></i>
+
+                </div>
+
+                <h2>
+                    <span
+                        class="counter"
+                        data-target="10000">
+
+                        0
+
+                    </span>+
+
+                </h2>
+
+                <p>
+                    Happy Customers
+                </p>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+
+                    <i class="fa-solid fa-box"></i>
+
+                </div>
+
+                <h2>
+                    <span
+                        class="counter"
+                        data-target="500">
+
+                        0
+
+                    </span>+
+
+                </h2>
+
+                <p>
+                    Products
+                </p>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+
+                    <i class="fa-solid fa-truck-fast"></i>
+
+                </div>
+
+                <h2>
+                    <span
+                        class="counter"
+                        data-target="15000">
+
+                        0
+
+                    </span>+
+
+                </h2>
+
+                <p>
+                    Orders Delivered
+                </p>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+
+                    <i class="fa-solid fa-star"></i>
+
+                </div>
+
+                <h2>
+
+                    <span
+                        class="counter"
+                        data-target="98">
+
+                        0
+
+                    </span>%
+
+                </h2>
+
+                <p>
+                    Customer Satisfaction
+                </p>
+
+            </div>
+
+        </div>
 
     </div>
 
 </section>
 
-<!-- ================= MISSION & VISION ================= -->
+
+
+<!-- =====================================================
+     OUR STORY
+===================================================== -->
+
+<section class="story-section">
+
+    <div class="container">
+
+        <div class="story-grid">
+
+
+            <!-- IMAGE -->
+
+            <div class="story-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=900&auto=format&fit=crop&q=80"
+                    alt="SwiftStore shopping">
+
+                <div class="experience-card">
+
+                    <strong>
+                        2026
+                    </strong>
+
+                    <span>
+                        Our Journey
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- CONTENT -->
+
+            <div class="story-content">
+
+                <span class="section-label">
+                    OUR STORY
+                </span>
+
+
+                <h2>
+                    More than just
+                    an online store.
+                </h2>
+
+
+                <p>
+
+                    SwiftStore was created with one
+                    simple idea: online shopping should
+                    feel easy, fast and enjoyable.
+
+                </p>
+
+
+                <p>
+
+                    From everyday essentials to the
+                    latest technology, we bring products
+                    together in one convenient place.
+
+                </p>
+
+
+                <div class="story-points">
+
+
+                    <div>
+
+                        <i class="fa-solid fa-circle-check"></i>
+
+                        <span>
+                            Carefully selected products
+                        </span>
+
+                    </div>
+
+
+                    <div>
+
+                        <i class="fa-solid fa-circle-check"></i>
+
+                        <span>
+                            Simple shopping experience
+                        </span>
+
+                    </div>
+
+
+                    <div>
+
+                        <i class="fa-solid fa-circle-check"></i>
+
+                        <span>
+                            Secure and reliable checkout
+                        </span>
+
+                    </div>
+
+
+                    <div>
+
+                        <i class="fa-solid fa-circle-check"></i>
+
+                        <span>
+                            Fast delivery
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     MISSION & VISION
+===================================================== -->
 
 <section class="mission-section">
 
-    <div class="mission-card">
+    <div class="container">
 
-        <i class="fa-solid fa-bullseye"></i>
 
-        <h2>Our Mission</h2>
+        <div class="section-heading">
 
-        <p>
-            Our mission is to provide high-quality products at affordable
-            prices while delivering a secure, reliable, and enjoyable
-            online shopping experience to every customer.
-        </p>
+            <span class="section-label">
+                WHAT DRIVES US
+            </span>
 
-    </div>
-
-    <div class="mission-card">
-
-        <i class="fa-solid fa-eye"></i>
-
-        <h2>Our Vision</h2>
-
-        <p>
-            Our vision is to become one of the most trusted and customer-
-            focused online shopping platforms by offering innovation,
-            convenience, and outstanding customer service.
-        </p>
-
-    </div>
-
-</section>
-
-<!-- ================= WHY CHOOSE US ================= -->
-
-<section class="why-us">
-
-    <h2>Why Choose Swift Store?</h2>
-
-    <div class="why-container">
-
-        <div class="why-card">
-
-            <i class="fa-solid fa-truck-fast"></i>
-
-            <h3>Fast Delivery</h3>
+            <h2>
+                Our Mission & Vision
+            </h2>
 
             <p>
-                Quick and reliable delivery service across the country.
+                Creating better shopping experiences
+                for everyone.
             </p>
 
         </div>
 
-        <div class="why-card">
 
-            <i class="fa-solid fa-shield-halved"></i>
+        <div class="mission-grid">
 
-            <h3>Secure Payments</h3>
+
+            <!-- MISSION -->
+
+            <div class="mission-card mission">
+
+                <div class="mission-icon">
+
+                    <i class="fa-solid fa-bullseye"></i>
+
+                </div>
+
+
+                <span>
+                    OUR MISSION
+                </span>
+
+
+                <h3>
+                    Make shopping effortless.
+                </h3>
+
+
+                <p>
+
+                    Our mission is to provide customers
+                    with quality products, transparent
+                    pricing and an easy shopping journey.
+
+                </p>
+
+
+                <div class="mission-line"></div>
+
+            </div>
+
+
+
+            <!-- VISION -->
+
+            <div class="mission-card vision">
+
+                <div class="mission-icon">
+
+                    <i class="fa-solid fa-eye"></i>
+
+                </div>
+
+
+                <span>
+                    OUR VISION
+                </span>
+
+
+                <h3>
+                    Build the future of shopping.
+                </h3>
+
+
+                <p>
+
+                    We want SwiftStore to become a trusted
+                    destination where technology and
+                    customer experience work together.
+
+                </p>
+
+
+                <div class="mission-line"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     VALUES
+===================================================== -->
+
+<section class="values-section">
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                OUR VALUES
+            </span>
+
+            <h2>
+                What We Believe In
+            </h2>
+
+        </div>
+
+
+        <div class="values-grid">
+
+
+            <div class="value-card">
+
+                <div class="value-icon">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                </div>
+
+                <h3>
+                    Customer First
+                </h3>
+
+                <p>
+
+                    Every decision starts with
+                    our customers.
+
+                </p>
+
+            </div>
+
+
+            <div class="value-card">
+
+                <div class="value-icon">
+
+                    <i class="fa-solid fa-gem"></i>
+
+                </div>
+
+                <h3>
+                    Quality
+                </h3>
+
+                <p>
+
+                    We focus on products that
+                    deliver real value.
+
+                </p>
+
+            </div>
+
+
+            <div class="value-card">
+
+                <div class="value-icon">
+
+                    <i class="fa-solid fa-bolt"></i>
+
+                </div>
+
+                <h3>
+                    Speed
+                </h3>
+
+                <p>
+
+                    Fast browsing, fast checkout
+                    and fast delivery.
+
+                </p>
+
+            </div>
+
+
+            <div class="value-card">
+
+                <div class="value-icon">
+
+                    <i class="fa-solid fa-handshake"></i>
+
+                </div>
+
+                <h3>
+                    Trust
+                </h3>
+
+                <p>
+
+                    Honest service and secure
+                    shopping for everyone.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     TEAM
+===================================================== -->
+
+<section class="team-section">
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                OUR TEAM
+            </span>
+
+            <h2>
+                The People Behind SwiftStore
+            </h2>
 
             <p>
-                100% safe and secure payment options for every purchase.
+                A small team focused on creating a
+                better shopping experience.
             </p>
 
         </div>
 
-        <div class="why-card">
 
-            <i class="fa-solid fa-award"></i>
+        <div class="team-grid">
 
-            <h3>Quality Products</h3>
+
+            <!-- TEAM MEMBER 1 -->
+
+            <div class="team-card">
+
+                <div class="team-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500&auto=format&fit=crop&q=80"
+                        alt="Team member">
+
+                </div>
+
+
+                <div class="team-info">
+
+                    <h3>
+                        Raja Reddy
+                    </h3>
+
+                    <span>
+                        Founder & Developer
+                    </span>
+
+
+                    <div class="team-social">
+
+                        <a href="#">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- TEAM MEMBER 2 -->
+
+            <div class="team-card">
+
+                <div class="team-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=500&auto=format&fit=crop&q=80"
+                        alt="Team member">
+
+                </div>
+
+
+                <div class="team-info">
+
+                    <h3>
+                        Priya Sharma
+                    </h3>
+
+                    <span>
+                        UI/UX Designer
+                    </span>
+
+
+                    <div class="team-social">
+
+                        <a href="#">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fa-brands fa-dribbble"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- TEAM MEMBER 3 -->
+
+            <div class="team-card">
+
+                <div class="team-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&auto=format&fit=crop&q=80"
+                        alt="Team member">
+
+                </div>
+
+
+                <div class="team-info">
+
+                    <h3>
+                        Arjun Kumar
+                    </h3>
+
+                    <span>
+                        Backend Developer
+                    </span>
+
+
+                    <div class="team-social">
+
+                        <a href="#">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+
+                        <a href="#">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CTA
+===================================================== -->
+
+<section class="about-cta">
+
+    <div class="container">
+
+        <div class="cta-content">
+
+            <span>
+                READY TO SHOP?
+            </span>
+
+            <h2>
+                Your next favorite
+                product is waiting.
+            </h2>
 
             <p>
-                Carefully selected premium-quality products from trusted brands.
+                Explore our collection and discover
+                something you'll love.
             </p>
 
-        </div>
 
-        <div class="why-card">
+            <a
+                href="products.html"
+                class="cta-btn">
 
-            <i class="fa-solid fa-headset"></i>
+                Explore Products
 
-            <h3>24/7 Support</h3>
+                <i class="fa-solid fa-arrow-right"></i>
 
-            <p>
-                Friendly customer support whenever you need assistance.
-            </p>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ================= OUR TEAM ================= -->
-
-<section class="team">
-
-    <h2>Meet Our Team</h2>
-
-    <div class="team-container">
-
-        <div class="team-card">
-
-            <img src="https://picsum.photos/250?person1" alt="CEO">
-
-            <h3>Rahul Sharma</h3>
-
-            <p>Founder & CEO</p>
-
-        </div>
-
-        <div class="team-card">
-
-            <img src="https://picsum.photos/250?person2" alt="Manager">
-
-            <h3>Priya Verma</h3>
-
-            <p>Marketing Manager</p>
-
-        </div>
-
-        <div class="team-card">
-
-            <img src="https://picsum.photos/250?person3" alt="Developer">
-
-            <h3>Amit Kumar</h3>
-
-            <p>Lead Developer</p>
-
-        </div>
-
-        <div class="team-card">
-
-            <img src="https://picsum.photos/250?person4" alt="Support">
-
-            <h3>Neha Singh</h3>
-
-            <p>Customer Support</p>
+            </a>
 
         </div>
 
@@ -255,125 +994,158 @@
 
 </section>
 
-<!-- ================= COMPANY STATS ================= -->
 
-<section class="stats">
 
-    <div class="stat-box">
+<!-- =====================================================
+     FOOTER
+===================================================== -->
 
-        <h2>50K+</h2>
+<footer class="footer">
 
-        <p>Happy Customers</p>
+    <div class="container">
 
-    </div>
+        <div class="footer-grid">
 
-    <div class="stat-box">
 
-        <h2>10K+</h2>
+            <div class="footer-about">
 
-        <p>Products</p>
+                <a
+                    href="index.html"
+                    class="logo">
 
-    </div>
+                    Swift<span>Store</span>
 
-    <div class="stat-box">
+                </a>
 
-        <h2>500+</h2>
 
-        <p>Brands</p>
+                <p>
 
-    </div>
+                    Your modern online shopping
+                    destination for electronics,
+                    fashion, audio and more.
 
-    <div class="stat-box">
+                </p>
 
-        <h2>99%</h2>
 
-        <p>Customer Satisfaction</p>
+                <div class="social-icons">
 
-    </div>
+                    <a href="#">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
 
-</section>
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
 
-<!-- ================= NEWSLETTER ================= -->
+                    <a href="#">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
 
-<section class="newsletter">
+                    <a href="#">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
 
-    <h2>Subscribe to Our Newsletter</h2>
+                </div>
 
-    <p>
-        Stay updated with the latest products, offers and exclusive discounts.
-    </p>
+            </div>
 
-    <form>
 
-        <input
-            type="email"
-            placeholder="Enter your email"
-            required>
+            <div>
 
-        <button type="submit">
-            Subscribe
-        </button>
+                <h3>
+                    Shop
+                </h3>
 
-    </form>
+                <a href="products.html">
+                    Products
+                </a>
 
-</section>
+                <a href="categories.html">
+                    Categories
+                </a>
 
-<!-- ================= FOOTER ================= -->
+                <a href="wishlist.html">
+                    Wishlist
+                </a>
 
-<footer>
+                <a href="cart.html">
+                    Cart
+                </a>
 
-    <div class="footer-box">
+            </div>
 
-        <h2>SwiftStore</h2>
 
-        <p>
-            Your trusted online shopping destination for quality products,
-            secure payments and fast delivery.
-        </p>
+            <div>
 
-    </div>
+                <h3>
+                    Company
+                </h3>
 
-    <div class="footer-box">
+                <a href="about.html">
+                    About Us
+                </a>
 
-        <h3>Quick Links</h3>
+                <a href="contact.html">
+                    Contact
+                </a>
 
-        <a href="index.html">Home</a>
-        <a href="products.html">Products</a>
-        <a href="categories.html">Categories</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
+                <a href="#">
+                    Privacy Policy
+                </a>
 
-    </div>
+                <a href="#">
+                    Terms
+                </a>
 
-    <div class="footer-box">
+            </div>
 
-        <h3>Customer Service</h3>
 
-        <a href="#">Privacy Policy</a>
-        <a href="#">Returns</a>
-        <a href="#">Terms & Conditions</a>
-        <a href="#">FAQ</a>
+            <div>
 
-    </div>
+                <h3>
+                    Support
+                </h3>
 
-    <div class="footer-box">
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                    +91 9876543210
+                </p>
 
-        <h3>Follow Us</h3>
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    support@swiftstore.com
+                </p>
 
-        <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
-        <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
-        <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
-        <a href="#"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Tirupati, Andhra Pradesh
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            © <span id="year"></span>
+            SwiftStore.
+            All Rights Reserved.
+
+        </div>
 
     </div>
 
 </footer>
 
-<div class="copyright">
 
-    © 2026 SwiftStore | All Rights Reserved.
 
-</div>
+<!-- =====================================================
+     ABOUT JS
+===================================================== -->
+
+<script src="store.js"></script>
 
 </body>
+
 </html>

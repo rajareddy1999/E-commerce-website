@@ -1,314 +1,1299 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Categories | Swift Store</title>
 
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Categories | SwiftStore</title>
+
+
+    <!-- Google Font -->
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
 
     <!-- Font Awesome -->
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 
-    <link rel="stylesheet" href="categories.css">
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+
+    <!-- Categories CSS -->
+
+    <link
+        rel="stylesheet"
+        href="categories.css">
+
 </head>
-<script src="script.js"></script>
+
+
 <body>
 
-<!-- ================= TOP BAR ================= -->
+
+<!-- =====================================================
+     TOP BAR
+===================================================== -->
 
 <div class="top-bar">
-    🚚 Free Shipping on Orders Above ₹999 | 📞 +91 9876543210
+
+    <span>
+        🚚 Free Shipping on Orders Above ₹999
+    </span>
+
+    <span>
+        🎁 Use Code <strong>SWIFT10</strong> & Save 10%
+    </span>
+
 </div>
 
-<!-- ================= HEADER ================= -->
 
-<header>
 
-    <div class="logo">
-        Swift<span>Store</span>
-    </div>
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="products.html">Products</a>
-        <a href="categories.html" class="active">Categories</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-    </nav>
+<header class="navbar">
 
-    <div class="icons">
-        <a href="wishlist.html">
-            <i class="fa-regular fa-heart"></i>
+    <div class="nav-container">
+
+
+        <!-- LOGO -->
+
+        <a
+            href="index.html"
+            class="logo">
+
+            Swift<span>Store</span>
+
         </a>
 
-        <a href="cart.html">
-            <i class="fa-solid fa-cart-shopping"></i>
-        </a>
 
-        <a href="login.html" class="login-btn">
-            Login
-        </a>
+        <!-- MENU -->
+
+        <button
+            class="menu-btn"
+            id="menuBtn">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+
+        <!-- NAV LINKS -->
+
+        <nav
+            class="nav-links"
+            id="navLinks">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="products.html">
+                Products
+            </a>
+
+            <a
+                href="categories.html"
+                class="active">
+
+                Categories
+
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+        </nav>
+
+
+        <!-- NAV ACTIONS -->
+
+        <div class="nav-actions">
+
+
+            <!-- WISHLIST -->
+
+            <a
+                href="wishlist.html"
+                class="nav-icon">
+
+                <i class="fa-solid fa-heart"></i>
+
+                <span
+                    class="count"
+                    id="wishlistCount">
+
+                    0
+
+                </span>
+
+            </a>
+
+
+            <!-- CART -->
+
+            <a
+                href="cart.html"
+                class="nav-icon">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span
+                    class="count"
+                    id="cartCount">
+
+                    0
+
+                </span>
+
+            </a>
+
+
+            <!-- LOGIN -->
+
+            <a
+                href="login.html"
+                class="login-btn">
+
+                Login
+
+            </a>
+
+        </div>
+
     </div>
 
 </header>
 
-<!-- ================= HERO ================= -->
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
 
 <section class="category-hero">
 
-    <h1>Shop By Categories</h1>
+    <div class="container">
 
-    <p>
-        Explore thousands of products from different categories and
-        find everything you need in one place.
-    </p>
 
-</section>
+        <div class="breadcrumb">
 
-<!-- ================= CATEGORY SECTION ================= -->
+            <a href="index.html">
+                Home
+            </a>
 
-<section class="categories">
+            <i class="fa-solid fa-chevron-right"></i>
 
-    <!-- Mobile -->
+            <span>
+                Categories
+            </span>
 
-    <div class="category-card">
+        </div>
 
-        <img src="https://picsum.photos/350/250?mobile" alt="Mobiles">
 
-        <h3>Mobiles</h3>
+        <div class="hero-content">
 
-        <p>
-            Latest smartphones from Apple, Samsung, OnePlus,
-            Xiaomi and many more.
-        </p>
 
-        <a href="products.html">
-            <button>Shop Now</button>
-        </a>
+            <div class="hero-text">
 
-    </div>
+                <span class="hero-label">
+                    EXPLORE SWIFTSTORE
+                </span>
 
-    <!-- Laptop -->
 
-    <div class="category-card">
+                <h1>
 
-        <img src="https://picsum.photos/350/250?laptop" alt="Laptops">
+                    Shop by
+                    <span>Category.</span>
 
-        <h3>Laptops</h3>
+                </h1>
 
-        <p>
-            Powerful laptops for students, gaming,
-            programming and business.
-        </p>
 
-        <a href="products.html">
-            <button>Shop Now</button>
-        </a>
+                <p>
 
-    </div>
+                    Discover carefully selected products
+                    across technology, fashion, lifestyle
+                    and everyday essentials.
 
-    <!-- Smart Watch -->
+                </p>
 
-    <div class="category-card">
 
-        <img src="https://picsum.photos/350/250?watch" alt="Smart Watch">
+                <a
+                    href="products.html"
+                    class="hero-btn">
 
-        <h3>Smart Watches</h3>
+                    Explore All Products
 
-        <p>
-            Premium smart watches with health tracking,
-            fitness and calling features.
-        </p>
+                    <i class="fa-solid fa-arrow-right"></i>
 
-        <a href="products.html">
-            <button>Shop Now</button>
-        </a>
+                </a>
 
-    </div>
+            </div>
 
-    <!-- Fashion -->
 
-    <div class="category-card">
+            <div class="hero-visual">
 
-        <img src="https://picsum.photos/350/250?fashion" alt="Fashion">
 
-        <h3>Fashion</h3>
+                <div class="floating-card card-one">
 
-        <p>
-            Trending men's, women's and kids' fashion
-            at affordable prices.
-        </p>
+                    <i class="fa-solid fa-mobile-screen"></i>
 
-        <a href="products.html">
-            <button>Shop Now</button>
-        </a>
+                </div>
 
-    </div>
 
-        <!-- Accessories -->
+                <div class="floating-card card-two">
 
-    <div class="category-card">
+                    <i class="fa-solid fa-headphones"></i>
 
-        <img src="https://picsum.photos/350/250?headphones" alt="Accessories">
+                </div>
 
-        <h3>Accessories</h3>
 
-        <p>
-            Headphones, speakers, keyboards, mice,
-            chargers and other essential accessories.
-        </p>
+                <div class="floating-card card-three">
 
-        <a href="products.html">
-            <button>Shop Now</button>
-        </a>
+                    <i class="fa-solid fa-shirt"></i>
 
-    </div>
+                </div>
 
-    <!-- Home & Kitchen -->
 
-    <div class="category-card">
+                <div class="hero-circle">
 
-        <img src="https://picsum.photos/350/250?kitchen" alt="Home & Kitchen">
+                    <i class="fa-solid fa-bag-shopping"></i>
 
-        <h3>Home & Kitchen</h3>
+                </div>
 
-        <p>
-            Upgrade your home with quality kitchen
-            appliances and home essentials.
-        </p>
+            </div>
 
-        <a href="products.html">
-            <button>Shop Now</button>
-        </a>
-
-    </div>
-
-    <!-- Beauty -->
-
-    <div class="category-card">
-
-        <img src="https://picsum.photos/350/250?beauty" alt="Beauty">
-
-        <h3>Beauty</h3>
-
-        <p>
-            Discover skincare, makeup, grooming,
-            perfumes and beauty care products.
-        </p>
-
-        <a href="products.html">
-            <button>Shop Now</button>
-        </a>
-
-    </div>
-
-    <!-- Sports -->
-
-    <div class="category-card">
-
-        <img src="https://picsum.photos/350/250?sports" alt="Sports">
-
-        <h3>Sports</h3>
-
-        <p>
-            Cricket, football, gym equipment,
-            fitness accessories and outdoor gear.
-        </p>
-
-        <a href="products.html">
-            <button>Shop Now</button>
-        </a>
+        </div>
 
     </div>
 
 </section>
 
-<!-- ================= NEWSLETTER ================= -->
 
-<section class="newsletter">
 
-    <h2>Subscribe to Our Newsletter</h2>
+<!-- =====================================================
+     CATEGORY SECTION
+===================================================== -->
 
-    <p>
-        Get the latest offers, discounts and new arrivals directly in your inbox.
-    </p>
+<section class="categories-section">
 
-    <form>
+    <div class="container">
 
-        <input
-            type="email"
-            placeholder="Enter your email"
-            required>
 
-        <button type="submit">
-            Subscribe
-        </button>
+        <!-- SECTION HEADER -->
 
-    </form>
+        <div class="section-header">
+
+
+            <div>
+
+                <span class="section-label">
+                    OUR COLLECTION
+                </span>
+
+                <h2>
+                    Browse Categories
+                </h2>
+
+                <p>
+                    Find exactly what you're looking for.
+                </p>
+
+            </div>
+
+
+            <!-- SEARCH -->
+
+            <div class="category-search">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="categorySearch"
+                    placeholder="Search category...">
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             CATEGORY GRID
+        ================================================== -->
+
+        <div
+            class="category-grid"
+            id="categoryGrid">
+
+
+            <!-- ELECTRONICS -->
+
+            <article
+                class="category-card electronics"
+                data-category="electronics">
+
+
+                <div class="category-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1468495244123-6c6c332eeece?w=700&auto=format&fit=crop&q=80"
+                        alt="Electronics">
+
+                    <div class="image-overlay"></div>
+
+
+                    <div class="category-icon">
+
+                        <i class="fa-solid fa-microchip"></i>
+
+                    </div>
+
+                </div>
+
+
+                <div class="category-content">
+
+                    <span class="category-number">
+                        01
+                    </span>
+
+                    <h3>
+                        Electronics
+                    </h3>
+
+                    <p>
+                        Phones, laptops, gadgets and
+                        smart technology.
+                    </p>
+
+
+                    <div class="category-bottom">
+
+                        <span>
+                            2 Products
+                        </span>
+
+                        <button
+                            class="category-btn"
+                            data-category="Electronics">
+
+                            Explore
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- AUDIO -->
+
+            <article
+                class="category-card audio"
+                data-category="audio">
+
+
+                <div class="category-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700&auto=format&fit=crop&q=80"
+                        alt="Audio">
+
+                    <div class="image-overlay"></div>
+
+
+                    <div class="category-icon">
+
+                        <i class="fa-solid fa-headphones"></i>
+
+                    </div>
+
+                </div>
+
+
+                <div class="category-content">
+
+                    <span class="category-number">
+                        02
+                    </span>
+
+                    <h3>
+                        Audio
+                    </h3>
+
+                    <p>
+                        Premium headphones, earbuds
+                        and speakers.
+                    </p>
+
+
+                    <div class="category-bottom">
+
+                        <span>
+                            1 Product
+                        </span>
+
+                        <button
+                            class="category-btn"
+                            data-category="Audio">
+
+                            Explore
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- FASHION -->
+
+            <article
+                class="category-card fashion"
+                data-category="fashion">
+
+
+                <div class="category-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=700&auto=format&fit=crop&q=80"
+                        alt="Fashion">
+
+                    <div class="image-overlay"></div>
+
+
+                    <div class="category-icon">
+
+                        <i class="fa-solid fa-shirt"></i>
+
+                    </div>
+
+                </div>
+
+
+                <div class="category-content">
+
+                    <span class="category-number">
+                        03
+                    </span>
+
+                    <h3>
+                        Fashion
+                    </h3>
+
+                    <p>
+                        Modern clothing and lifestyle
+                        essentials.
+                    </p>
+
+
+                    <div class="category-bottom">
+
+                        <span>
+                            1 Product
+                        </span>
+
+                        <button
+                            class="category-btn"
+                            data-category="Fashion">
+
+                            Explore
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- FOOTWEAR -->
+
+            <article
+                class="category-card footwear"
+                data-category="footwear">
+
+
+                <div class="category-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700&auto=format&fit=crop&q=80"
+                        alt="Footwear">
+
+                    <div class="image-overlay"></div>
+
+
+                    <div class="category-icon">
+
+                        <i class="fa-solid fa-shoe-prints"></i>
+
+                    </div>
+
+                </div>
+
+
+                <div class="category-content">
+
+                    <span class="category-number">
+                        04
+                    </span>
+
+                    <h3>
+                        Footwear
+                    </h3>
+
+                    <p>
+                        Stylish sneakers and comfortable
+                        everyday shoes.
+                    </p>
+
+
+                    <div class="category-bottom">
+
+                        <span>
+                            1 Product
+                        </span>
+
+                        <button
+                            class="category-btn"
+                            data-category="Footwear">
+
+                            Explore
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- WEARABLES -->
+
+            <article
+                class="category-card wearables"
+                data-category="wearables">
+
+
+                <div class="category-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700&auto=format&fit=crop&q=80"
+                        alt="Wearables">
+
+                    <div class="image-overlay"></div>
+
+
+                    <div class="category-icon">
+
+                        <i class="fa-solid fa-clock"></i>
+
+                    </div>
+
+                </div>
+
+
+                <div class="category-content">
+
+                    <span class="category-number">
+                        05
+                    </span>
+
+                    <h3>
+                        Wearables
+                    </h3>
+
+                    <p>
+                        Smart watches and connected
+                        lifestyle devices.
+                    </p>
+
+
+                    <div class="category-bottom">
+
+                        <span>
+                            1 Product
+                        </span>
+
+                        <button
+                            class="category-btn"
+                            data-category="Wearables">
+
+                            Explore
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- APPLIANCES -->
+
+            <article
+                class="category-card appliances"
+                data-category="appliances">
+
+
+                <div class="category-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=700&auto=format&fit=crop&q=80"
+                        alt="Appliances">
+
+                    <div class="image-overlay"></div>
+
+
+                    <div class="category-icon">
+
+                        <i class="fa-solid fa-tv"></i>
+
+                    </div>
+
+                </div>
+
+
+                <div class="category-content">
+
+                    <span class="category-number">
+                        06
+                    </span>
+
+                    <h3>
+                        Appliances
+                    </h3>
+
+                    <p>
+                        Smart TVs and modern home
+                        appliances.
+                    </p>
+
+
+                    <div class="category-bottom">
+
+                        <span>
+                            1 Product
+                        </span>
+
+                        <button
+                            class="category-btn"
+                            data-category="Appliances">
+
+                            Explore
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- FRAGRANCE -->
+
+            <article
+                class="category-card fragrance"
+                data-category="fragrance">
+
+
+                <div class="category-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=700&auto=format&fit=crop&q=80"
+                        alt="Fragrance">
+
+                    <div class="image-overlay"></div>
+
+
+                    <div class="category-icon">
+
+                        <i class="fa-solid fa-spray-can-sparkles"></i>
+
+                    </div>
+
+                </div>
+
+
+                <div class="category-content">
+
+                    <span class="category-number">
+                        07
+                    </span>
+
+                    <h3>
+                        Fragrance
+                    </h3>
+
+                    <p>
+                        Premium perfumes and fragrances
+                        for every occasion.
+                    </p>
+
+
+                    <div class="category-bottom">
+
+                        <span>
+                            1 Product
+                        </span>
+
+                        <button
+                            class="category-btn"
+                            data-category="Fragrance">
+
+                            Explore
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- BAGS -->
+
+            <article
+                class="category-card bags"
+                data-category="bags">
+
+
+                <div class="category-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=700&auto=format&fit=crop&q=80"
+                        alt="Bags">
+
+                    <div class="image-overlay"></div>
+
+
+                    <div class="category-icon">
+
+                        <i class="fa-solid fa-bag-shopping"></i>
+
+                    </div>
+
+                </div>
+
+
+                <div class="category-content">
+
+                    <span class="category-number">
+                        08
+                    </span>
+
+                    <h3>
+                        Bags
+                    </h3>
+
+                    <p>
+                        Minimalist backpacks and everyday
+                        carry essentials.
+                    </p>
+
+
+                    <div class="category-bottom">
+
+                        <span>
+                            1 Product
+                        </span>
+
+                        <button
+                            class="category-btn"
+                            data-category="Bags">
+
+                            Explore
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+
+        <!-- NO RESULTS -->
+
+        <div
+            class="no-results"
+            id="noResults">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <h3>
+                No category found
+            </h3>
+
+            <p>
+                Try searching for another category.
+            </p>
+
+        </div>
+
+    </div>
 
 </section>
 
-<!-- ================= FOOTER ================= -->
 
-<footer>
 
-    <div class="footer-box">
+<!-- =====================================================
+     FEATURE BANNER
+===================================================== -->
 
-        <h2>SwiftStore</h2>
+<section class="category-banner">
 
-        <p>
-            Your trusted online shopping destination with quality products,
-            secure payments and fast delivery.
-        </p>
+    <div class="container">
+
+        <div class="banner-content">
+
+            <span>
+                SWIFTSTORE COLLECTION
+            </span>
+
+            <h2>
+                Everything you need.
+                <br>
+                All in one place.
+            </h2>
+
+            <p>
+                Browse our complete product collection
+                and find something you'll love.
+            </p>
+
+            <a
+                href="products.html"
+                class="banner-btn">
+
+                Shop All Products
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+
+        <div class="banner-icon">
+
+            <i class="fa-solid fa-bag-shopping"></i>
+
+        </div>
 
     </div>
 
-    <div class="footer-box">
+</section>
 
-        <h3>Quick Links</h3>
 
-        <a href="index.html">Home</a>
-        <a href="products.html">Products</a>
-        <a href="categories.html">Categories</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
 
-    </div>
+<!-- =====================================================
+     FOOTER
+===================================================== -->
 
-    <div class="footer-box">
+<footer class="footer">
 
-        <h3>Customer Service</h3>
+    <div class="container">
 
-        <a href="#">Privacy Policy</a>
-        <a href="#">Returns</a>
-        <a href="#">FAQ</a>
-        <a href="#">Terms & Conditions</a>
+        <div class="footer-grid">
 
-    </div>
 
-    <div class="footer-box">
+            <div class="footer-about">
 
-        <h3>Follow Us</h3>
+                <a
+                    href="index.html"
+                    class="logo">
 
-        <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
-        <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
-        <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
-        <a href="#"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                    Swift<span>Store</span>
+
+                </a>
+
+                <p>
+                    Your modern online shopping destination
+                    for electronics, fashion, audio and more.
+                </p>
+
+
+                <div class="social-icons">
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    Shop
+                </h3>
+
+                <a href="products.html">
+                    Products
+                </a>
+
+                <a href="categories.html">
+                    Categories
+                </a>
+
+                <a href="wishlist.html">
+                    Wishlist
+                </a>
+
+                <a href="cart.html">
+                    Cart
+                </a>
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    Company
+                </h3>
+
+                <a href="about.html">
+                    About Us
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+                <a href="#">
+                    Privacy Policy
+                </a>
+
+                <a href="#">
+                    Terms
+                </a>
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    Support
+                </h3>
+
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                    +91 9876543210
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    support@swiftstore.com
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Tirupati, Andhra Pradesh
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            © <span id="year"></span>
+            SwiftStore.
+            All Rights Reserved.
+
+        </div>
 
     </div>
 
 </footer>
 
-<div class="copyright">
 
-    © 2026 SwiftStore | All Rights Reserved.
 
+<!-- TOAST -->
+
+<div
+    class="toast"
+    id="toast">
 </div>
 
-<script src="categories.js"></script>
+
+
+<!-- STORE JS -->
+
+<script src="store.js"></script>
+
+
+<!-- CATEGORY JS -->
+
+<script>
+
+document.addEventListener(
+    "DOMContentLoaded",
+    function() {
+
+
+        /* =========================================
+           MOBILE MENU
+        ========================================= */
+
+        const menuBtn =
+            document.getElementById(
+                "menuBtn"
+            );
+
+        const navLinks =
+            document.getElementById(
+                "navLinks"
+            );
+
+
+        if (menuBtn) {
+
+            menuBtn.addEventListener(
+                "click",
+                function() {
+
+                    navLinks.classList.toggle(
+                        "show"
+                    );
+
+                }
+            );
+
+        }
+
+
+
+        /* =========================================
+           CATEGORY SEARCH
+        ========================================= */
+
+        const search =
+            document.getElementById(
+                "categorySearch"
+            );
+
+
+        const cards =
+            document.querySelectorAll(
+                ".category-card"
+            );
+
+
+        const noResults =
+            document.getElementById(
+                "noResults"
+            );
+
+
+        search.addEventListener(
+            "input",
+            function() {
+
+                const value =
+                    this.value
+                        .trim()
+                        .toLowerCase();
+
+
+                let found = false;
+
+
+                cards.forEach(
+                    card => {
+
+                        const category =
+                            card
+                                .dataset
+                                .category
+                                .toLowerCase();
+
+
+                        const title =
+                            card
+                                .querySelector("h3")
+                                .textContent
+                                .toLowerCase();
+
+
+                        if (
+                            category.includes(value) ||
+                            title.includes(value)
+                        ) {
+
+                            card.style.display =
+                                "block";
+
+                            found = true;
+
+                        }
+
+                        else {
+
+                            card.style.display =
+                                "none";
+
+                        }
+
+                    }
+                );
+
+
+                noResults.classList.toggle(
+                    "show",
+                    !found
+                );
+
+            }
+        );
+
+
+
+        /* =========================================
+           CATEGORY BUTTONS
+        ========================================= */
+
+        const categoryButtons =
+            document.querySelectorAll(
+                ".category-btn"
+            );
+
+
+        categoryButtons.forEach(
+            button => {
+
+                button.addEventListener(
+                    "click",
+                    function(event) {
+
+                        event.stopPropagation();
+
+
+                        const category =
+                            this.dataset.category;
+
+
+                        /*
+                         * Send category to products page.
+                         */
+
+                        window.location.href =
+                            "products.html?category=" +
+                            encodeURIComponent(
+                                category
+                            );
+
+                    }
+                );
+
+            }
+        );
+
+
+
+        /* =========================================
+           CARD CLICK
+        ========================================= */
+
+        cards.forEach(
+            card => {
+
+                card.addEventListener(
+                    "click",
+                    function() {
+
+                        const button =
+                            this.querySelector(
+                                ".category-btn"
+                            );
+
+
+                        if (button) {
+
+                            button.click();
+
+                        }
+
+                    }
+                );
+
+            }
+        );
+
+    }
+);
+
+</script>
 
 </body>
+
 </html>

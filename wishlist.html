@@ -4,442 +4,489 @@
 <head>
 
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Wishlist | Swift Store</title>
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Wishlist | SwiftStore</title>
 
     <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
 
     <!-- Font Awesome -->
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 
-    <link rel="stylesheet" href="wishlist.css">
+    <!-- Wishlist CSS -->
+    <link
+        rel="stylesheet"
+        href="wishlist.css">
 
 </head>
-<script src="script.js"></script>
+
+
 <body>
 
-<!-- ================= TOP BAR ================= -->
+
+<!-- =====================================================
+     TOP BAR
+===================================================== -->
 
 <div class="top-bar">
-    ❤️ Save your favorite products in your wishlist!
+
+    <span>
+        🚚 Free delivery on orders above ₹999
+    </span>
+
+    <span>
+        🎁 Use code <strong>SWIFT10</strong> for 10% OFF
+    </span>
+
 </div>
 
-<!-- ================= HEADER ================= -->
 
-<header>
 
-    <div class="logo">
-        Swift<span>Store</span>
-    </div>
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
 
-    <nav>
+<header class="navbar">
 
-        <a href="index.html">Home</a>
-        <a href="products.html">Products</a>
-        <a href="categories.html">Categories</a>
-        <a href="deals.html">Deals</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
+    <div class="nav-container">
 
-    </nav>
 
-    <div class="icons">
+        <!-- LOGO -->
 
-        <a href="wishlist.html">
-            <i class="fa-solid fa-heart"></i>
+        <a
+            href="index.html"
+            class="logo">
+
+            Swift<span>Store</span>
+
         </a>
 
-        <a href="cart.html">
-            <i class="fa-solid fa-cart-shopping"></i>
-        </a>
 
-        <a href="login.html" class="login-btn">
-            Login
-        </a>
+        <!-- MOBILE MENU -->
+
+        <button
+            class="menu-btn"
+            id="menuBtn">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+
+        <!-- NAV LINKS -->
+
+        <nav
+            class="nav-links"
+            id="navLinks">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="products.html">
+                Products
+            </a>
+
+            <a href="categories.html">
+                Categories
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+        </nav>
+
+
+        <!-- NAV ACTIONS -->
+
+        <div class="nav-actions">
+
+
+            <!-- WISHLIST -->
+
+            <a
+                href="wishlist.html"
+                class="nav-icon active-icon">
+
+                <i class="fa-solid fa-heart"></i>
+
+                <span
+                    class="count"
+                    id="wishlistCount">
+
+                    0
+
+                </span>
+
+            </a>
+
+
+            <!-- CART -->
+
+            <a
+                href="cart.html"
+                class="nav-icon">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span
+                    class="count"
+                    id="cartCount">
+
+                    0
+
+                </span>
+
+            </a>
+
+
+            <!-- LOGIN -->
+
+            <a
+                href="login.html"
+                class="login-btn">
+
+                Login
+
+            </a>
+
+        </div>
 
     </div>
 
 </header>
 
-<!-- ================= HERO ================= -->
+
+
+<!-- =====================================================
+     PAGE HERO
+===================================================== -->
 
 <section class="wishlist-hero">
 
-    <h1>❤️ My Wishlist</h1>
+    <div class="container">
 
-    <p>
-        Save your favorite products and purchase them anytime.
-    </p>
 
-</section>
+        <div class="breadcrumb">
 
-<!-- ================= WISHLIST PRODUCTS ================= -->
+            <a href="index.html">
+                Home
+            </a>
 
-<section class="wishlist-products">
+            <i class="fa-solid fa-chevron-right"></i>
 
-    <h2>Saved Products</h2>
-
-    <div class="wishlist-container">
-
-        <!-- Product 1 -->
-
-        <div class="wishlist-card">
-
-            <img src="images/mobile.jpg" alt="Mobile">
-
-            <h3>5G Smartphone</h3>
-
-            <div class="rating">
-                ⭐⭐⭐⭐⭐
-            </div>
-
-            <p class="price">₹19,999</p>
-
-            <div class="buttons">
-
-                <button class="cart-btn">
-                    <i class="fa-solid fa-cart-shopping"></i>
-                    Add to Cart
-                </button>
-
-                <button class="remove-btn">
-                    <i class="fa-solid fa-trash"></i>
-                    Remove
-                </button>
-
-            </div>
+            <span>
+                Wishlist
+            </span>
 
         </div>
 
-        <!-- Product 2 -->
 
-        <div class="wishlist-card">
+        <div class="hero-icon">
 
-            <img src="images/watch.jpg" alt="Smart Watch">
-
-            <h3>Smart Watch</h3>
-
-            <div class="rating">
-                ⭐⭐⭐⭐☆
-            </div>
-
-            <p class="price">₹3,499</p>
-
-            <div class="buttons">
-
-                <button class="cart-btn">
-                    <i class="fa-solid fa-cart-shopping"></i>
-                    Add to Cart
-                </button>
-
-                <button class="remove-btn">
-                    <i class="fa-solid fa-trash"></i>
-                    Remove
-                </button>
-
-            </div>
+            <i class="fa-solid fa-heart"></i>
 
         </div>
 
-        <!-- Product 3 -->
 
-        <div class="wishlist-card">
+        <span class="small-title">
+            YOUR FAVORITES
+        </span>
 
-            <img src="images/laptop.jpg" alt="Laptop">
 
-            <h3>Gaming Laptop</h3>
+        <h1>
+            My Wishlist
+        </h1>
 
-            <div class="rating">
-                ⭐⭐⭐⭐⭐
-            </div>
-
-            <p class="price">₹59,999</p>
-
-            <div class="buttons">
-
-                <button class="cart-btn">
-                    <i class="fa-solid fa-cart-shopping"></i>
-                    Add to Cart
-                </button>
-
-                <button class="remove-btn">
-                    <i class="fa-solid fa-trash"></i>
-                    Remove
-                </button>
-
-            </div>
-
-        </div>
-
-        <!-- Product 4 -->
-
-        <div class="wishlist-card">
-
-            <img src="images/shoes.jpg" alt="Sports Shoes">
-
-            <h3>Sports Shoes</h3>
-
-            <div class="rating">
-                ⭐⭐⭐⭐☆
-            </div>
-
-            <p class="price">₹2,199</p>
-
-            <div class="buttons">
-
-                <button class="cart-btn">
-                    <i class="fa-solid fa-cart-shopping"></i>
-                    Add to Cart
-                </button>
-
-                <button class="remove-btn">
-                    <i class="fa-solid fa-trash"></i>
-                    Remove
-                </button>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ================= MORE WISHLIST PRODUCTS ================= -->
-
-<section class="wishlist-products">
-
-    <div class="wishlist-container">
-
-        <!-- Product 5 -->
-
-        <div class="wishlist-card">
-
-            <img src="images/headphone.jpg" alt="Headphones">
-
-            <h3>Wireless Headphones</h3>
-
-            <div class="rating">
-                ⭐⭐⭐⭐⭐
-            </div>
-
-            <p class="price">₹1,999</p>
-
-            <div class="buttons">
-
-                <button class="cart-btn">
-                    <i class="fa-solid fa-cart-shopping"></i>
-                    Add to Cart
-                </button>
-
-                <button class="remove-btn">
-                    <i class="fa-solid fa-trash"></i>
-                    Remove
-                </button>
-
-            </div>
-
-        </div>
-
-        <!-- Product 6 -->
-
-        <div class="wishlist-card">
-
-            <img src="images/perfume.jpg" alt="Perfume">
-
-            <h3>Luxury Perfume</h3>
-
-            <div class="rating">
-                ⭐⭐⭐⭐☆
-            </div>
-
-            <p class="price">₹1,749</p>
-
-            <div class="buttons">
-
-                <button class="cart-btn">
-                    <i class="fa-solid fa-cart-shopping"></i>
-                    Add to Cart
-                </button>
-
-                <button class="remove-btn">
-                    <i class="fa-solid fa-trash"></i>
-                    Remove
-                </button>
-
-            </div>
-
-        </div>
-
-        <!-- Product 7 -->
-
-        <div class="wishlist-card">
-
-            <img src="images/backpack.jpg" alt="Backpack">
-
-            <h3>Travel Backpack</h3>
-
-            <div class="rating">
-                ⭐⭐⭐⭐⭐
-            </div>
-
-            <p class="price">₹1,049</p>
-
-            <div class="buttons">
-
-                <button class="cart-btn">
-                    <i class="fa-solid fa-cart-shopping"></i>
-                    Add to Cart
-                </button>
-
-                <button class="remove-btn">
-                    <i class="fa-solid fa-trash"></i>
-                    Remove
-                </button>
-
-            </div>
-
-        </div>
-
-        <!-- Product 8 -->
-
-        <div class="wishlist-card">
-
-            <img src="images/tv.jpg" alt="Smart TV">
-
-            <h3>43" Smart TV</h3>
-
-            <div class="rating">
-                ⭐⭐⭐⭐☆
-            </div>
-
-            <p class="price">₹23,999</p>
-
-            <div class="buttons">
-
-                <button class="cart-btn">
-                    <i class="fa-solid fa-cart-shopping"></i>
-                    Add to Cart
-                </button>
-
-                <button class="remove-btn">
-                    <i class="fa-solid fa-trash"></i>
-                    Remove
-                </button>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ================= EMPTY WISHLIST ================= -->
-
-<section class="empty-wishlist">
-
-    <i class="fa-regular fa-heart"></i>
-
-    <h2>Your Wishlist is Empty</h2>
-
-    <p>
-        Looks like you haven't added any products to your wishlist yet.
-    </p>
-
-    <a href="products.html" class="shop-btn">
-        Continue Shopping
-    </a>
-
-</section>
-
-<!-- ================= NEWSLETTER ================= -->
-
-<section class="newsletter">
-
-    <h2>Subscribe to Our Newsletter</h2>
-
-    <p>
-        Get updates about new arrivals, offers, and exclusive discounts.
-    </p>
-
-    <form>
-
-        <input
-            type="email"
-            placeholder="Enter your email"
-            required>
-
-        <button type="submit">
-            Subscribe
-        </button>
-
-    </form>
-
-</section>
-
-<!-- ================= FOOTER ================= -->
-
-<footer>
-
-    <div class="footer-box">
-
-        <h2>SwiftStore</h2>
 
         <p>
-            Shop smart with SwiftStore. Save your favorite products and enjoy secure online shopping.
+            Save the products you love and come back
+            to them whenever you're ready.
         </p>
 
     </div>
 
-    <div class="footer-box">
+</section>
 
-        <h3>Quick Links</h3>
 
-        <a href="index.html">Home</a>
-        <a href="products.html">Products</a>
-        <a href="categories.html">Categories</a>
-        <a href="deals.html">Deals</a>
-        <a href="contact.html">Contact</a>
+
+<!-- =====================================================
+     WISHLIST SECTION
+===================================================== -->
+
+<section class="wishlist-section">
+
+    <div class="container">
+
+
+        <!-- WISHLIST HEADER -->
+
+        <div class="wishlist-header">
+
+            <div>
+
+                <h2>
+                    Saved Products
+                </h2>
+
+                <p id="wishlistText">
+                    0 products saved
+                </p>
+
+            </div>
+
+
+            <a
+                href="products.html"
+                class="continue-shopping">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                Continue Shopping
+
+            </a>
+
+        </div>
+
+
+
+        <!-- =================================================
+             WISHLIST PRODUCTS
+        ================================================== -->
+
+        <div
+            class="wishlist-grid"
+            id="wishlistGrid">
+
+        </div>
+
+
+
+        <!-- =================================================
+             EMPTY WISHLIST
+        ================================================== -->
+
+        <div
+            class="empty-wishlist"
+            id="emptyWishlist">
+
+
+            <div class="empty-icon">
+
+                <i class="fa-regular fa-heart"></i>
+
+            </div>
+
+
+            <h2>
+                Your wishlist is empty
+            </h2>
+
+
+            <p>
+
+                You haven't saved any products yet.
+                Start exploring and save your favorites!
+
+            </p>
+
+
+            <a
+                href="products.html"
+                class="shop-btn">
+
+                <i class="fa-solid fa-bag-shopping"></i>
+
+                Explore Products
+
+            </a>
+
+        </div>
 
     </div>
 
-    <div class="footer-box">
+</section>
 
-        <h3>Customer Support</h3>
 
-        <a href="#">Privacy Policy</a>
-        <a href="#">Returns</a>
-        <a href="#">Terms & Conditions</a>
-        <a href="#">FAQs</a>
 
-    </div>
+<!-- =====================================================
+     FOOTER
+===================================================== -->
 
-    <div class="footer-box">
+<footer class="footer">
 
-        <h3>Follow Us</h3>
+    <div class="container">
 
-        <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
-        <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
-        <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
-        <a href="#"><i class="fab fa-linkedin"></i> LinkedIn</a>
+
+        <div class="footer-grid">
+
+
+            <!-- ABOUT -->
+
+            <div class="footer-about">
+
+                <a
+                    href="index.html"
+                    class="logo">
+
+                    Swift<span>Store</span>
+
+                </a>
+
+                <p>
+
+                    Your modern online shopping destination
+                    for electronics, fashion, audio and more.
+
+                </p>
+
+
+                <div class="social-icons">
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SHOP -->
+
+            <div>
+
+                <h3>
+                    Shop
+                </h3>
+
+                <a href="products.html">
+                    All Products
+                </a>
+
+                <a href="categories.html">
+                    Categories
+                </a>
+
+                <a href="wishlist.html">
+                    Wishlist
+                </a>
+
+                <a href="cart.html">
+                    Cart
+                </a>
+
+            </div>
+
+
+            <!-- COMPANY -->
+
+            <div>
+
+                <h3>
+                    Company
+                </h3>
+
+                <a href="about.html">
+                    About Us
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+                <a href="#">
+                    Privacy Policy
+                </a>
+
+                <a href="#">
+                    Terms
+                </a>
+
+            </div>
+
+
+            <!-- SUPPORT -->
+
+            <div>
+
+                <h3>
+                    Support
+                </h3>
+
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                    +91 9876543210
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    support@swiftstore.com
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Tirupati, Andhra Pradesh
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            © <span id="year"></span>
+            SwiftStore.
+            All Rights Reserved.
+
+        </div>
 
     </div>
 
 </footer>
 
-<!-- ================= COPYRIGHT ================= -->
 
-<div class="copyright">
 
-    © 2026 SwiftStore | All Rights Reserved.
+<!-- TOAST -->
+
+<div
+    class="toast"
+    id="toast">
 
 </div>
 
-<script src="wishlist.js"></script>
+
+
+<!-- JAVASCRIPT -->
+
+<script src="store.js"></script>
 
 </body>
+
 </html>

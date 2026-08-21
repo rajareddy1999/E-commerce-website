@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>My Orders | SwiftStore</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link
+        rel="stylesheet"
+        href="orders.css">
+
+</head>
+
+<body>
+
+
+<!-- =====================================================
+     TOP BAR
+===================================================== -->
+
+<div class="top-bar">
+
+    🚚 Free Shipping on Orders Above ₹999
+
+    <span>
+        | 🎁 Use Code <strong>SWIFT10</strong> & Save 10%
+    </span>
+
+</div>
+
+
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<header class="navbar">
+
+    <div class="nav-container">
+
+
+        <a
+            href="index.html"
+            class="logo">
+
+            Swift<span>Store</span>
+
+        </a>
+
+
+        <button
+            class="menu-btn"
+            id="menuBtn">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+
+        <nav
+            class="nav-links"
+            id="navLinks">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="products.html">
+                Products
+            </a>
+
+            <a href="categories.html">
+                Categories
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+        </nav>
+
+
+        <div class="nav-actions">
+
+
+            <a
+                href="wishlist.html"
+                class="nav-icon">
+
+                <i class="fa-solid fa-heart"></i>
+
+                <span id="wishlistCount">
+                    0
+                </span>
+
+            </a>
+
+
+            <a
+                href="cart.html"
+                class="nav-icon">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span id="cartCount">
+                    0
+                </span>
+
+            </a>
+
+
+            <a
+                href="profile.html"
+                class="profile-nav">
+
+                <i class="fa-solid fa-user"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="orders-hero">
+
+    <div class="container">
+
+        <div class="breadcrumb">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <i class="fa-solid fa-chevron-right"></i>
+
+            <span>
+                My Orders
+            </span>
+
+        </div>
+
+
+        <div class="hero-content">
+
+            <span>
+                ORDER HISTORY
+            </span>
+
+            <h1>
+                My Orders
+            </h1>
+
+            <p>
+                Track your orders and view your
+                previous purchases.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     ORDERS MAIN
+===================================================== -->
+
+<main class="orders-main">
+
+    <div class="container">
+
+
+        <!-- ORDER HEADER -->
+
+        <div class="orders-header">
+
+            <div>
+
+                <span>
+                    YOUR PURCHASES
+                </span>
+
+                <h2>
+                    Recent Orders
+                </h2>
+
+            </div>
+
+
+            <a
+                href="products.html"
+                class="shop-button">
+
+                <i class="fa-solid fa-bag-shopping"></i>
+
+                Continue Shopping
+
+            </a>
+
+        </div>
+
+
+
+        <!-- FILTER -->
+
+        <div class="order-filters">
+
+            <button
+                class="order-filter active"
+                data-filter="all">
+
+                All
+
+            </button>
+
+            <button
+                class="order-filter"
+                data-filter="Processing">
+
+                Processing
+
+            </button>
+
+            <button
+                class="order-filter"
+                data-filter="Shipped">
+
+                Shipped
+
+            </button>
+
+            <button
+                class="order-filter"
+                data-filter="Delivered">
+
+                Delivered
+
+            </button>
+
+            <button
+                class="order-filter"
+                data-filter="Cancelled">
+
+                Cancelled
+
+            </button>
+
+        </div>
+
+
+
+        <!-- ORDERS -->
+
+        <div
+            class="orders-list"
+            id="ordersList">
+
+        </div>
+
+
+
+        <!-- EMPTY -->
+
+        <div
+            class="empty-orders"
+            id="emptyOrders">
+
+            <div class="empty-icon">
+
+                <i class="fa-solid fa-box-open"></i>
+
+            </div>
+
+            <h2>
+                No orders yet
+            </h2>
+
+            <p>
+                You haven't placed any orders.
+                Start shopping to see your orders here.
+            </p>
+
+            <a
+                href="products.html"
+                class="empty-button">
+
+                Start Shopping
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</main>
+
+
+
+<!-- =====================================================
+     ORDER DETAILS MODAL
+===================================================== -->
+
+<div
+    class="modal-overlay"
+    id="orderModal">
+
+
+    <div class="order-modal">
+
+
+        <button
+            class="close-modal"
+            id="closeOrderModal">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+
+        <div
+            id="orderModalContent">
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     CANCEL MODAL
+===================================================== -->
+
+<div
+    class="modal-overlay"
+    id="cancelModal">
+
+
+    <div class="confirm-modal">
+
+
+        <div class="confirm-icon">
+
+            <i class="fa-solid fa-triangle-exclamation"></i>
+
+        </div>
+
+
+        <h2>
+            Cancel Order?
+        </h2>
+
+
+        <p>
+            Are you sure you want to cancel this order?
+            This action cannot be undone.
+        </p>
+
+
+        <div class="confirm-actions">
+
+            <button
+                id="cancelNo"
+                class="cancel-button">
+
+                Keep Order
+
+            </button>
+
+
+            <button
+                id="cancelYes"
+                class="danger-button">
+
+                Cancel Order
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     TOAST
+===================================================== -->
+
+<div
+    class="toast"
+    id="orderToast">
+</div>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+
+            <div>
+
+                <a
+                    href="index.html"
+                    class="logo">
+
+                    Swift<span>Store</span>
+
+                </a>
+
+                <p>
+                    Your modern online shopping destination.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    Shop
+                </h3>
+
+                <a href="products.html">
+                    Products
+                </a>
+
+                <a href="categories.html">
+                    Categories
+                </a>
+
+                <a href="wishlist.html">
+                    Wishlist
+                </a>
+
+                <a href="cart.html">
+                    Cart
+                </a>
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    Account
+                </h3>
+
+                <a href="profile.html">
+                    My Profile
+                </a>
+
+                <a href="orders.html">
+                    My Orders
+                </a>
+
+                <a href="contact.html">
+                    Support
+                </a>
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    Support
+                </h3>
+
+                <p>
+                    +91 9876543210
+                </p>
+
+                <p>
+                    support@swiftstore.com
+                </p>
+
+                <p>
+                    Tirupati, Andhra Pradesh
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            © 2026 SwiftStore.
+            All Rights Reserved.
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+
+<script src="store.js"></script>
+
+</body>
+
+</html>

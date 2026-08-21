@@ -1,367 +1,705 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Swift Store | Shopping Cart</title>
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="cart.css">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart | SwiftStore</title>
+
+
+    <!-- Google Font -->
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
 
     <!-- Font Awesome -->
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+
+    <!-- Cart CSS -->
+
+    <link
+        rel="stylesheet"
+        href="cart.css">
+
 </head>
-<script src="script.js"></script>
+
+
 <body>
 
-<!-- ==========================
-TOP BAR
-========================== -->
+
+<!-- =====================================================
+     TOP BAR
+===================================================== -->
 
 <div class="top-bar">
-    🚚 Free Delivery on Orders Above ₹999 | Easy Returns | Secure Payments
+
+    <span>
+        🚚 Free delivery on orders above ₹999
+    </span>
+
+    <span>
+        🎁 Use code <strong>SWIFT10</strong> for 10% OFF
+    </span>
+
 </div>
 
-<!-- ==========================
-HEADER
-========================== -->
 
-<header>
 
-    <div class="logo">
-        Swift <span>Store</span>
-    </div>
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="products.html">Products</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-    </nav>
+<header class="navbar">
 
-    <div class="icons">
-        <i class="fa-solid fa-magnifying-glass"></i>
-        <i class="fa-regular fa-heart"></i>
-        <i class="fa-solid fa-cart-shopping"></i>
-        <a href="login.html" class="login-btn">Login</a>
+    <div class="nav-container">
+
+
+        <!-- LOGO -->
+
+        <a
+            href="index.html"
+            class="logo">
+
+            Swift<span>Store</span>
+
+        </a>
+
+
+        <!-- MOBILE MENU -->
+
+        <button
+            class="menu-btn"
+            id="menuBtn">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+
+        <!-- NAV LINKS -->
+
+        <nav
+            class="nav-links"
+            id="navLinks">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="products.html">
+                Products
+            </a>
+
+            <a href="categories.html">
+                Categories
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+        </nav>
+
+
+        <!-- NAV ACTIONS -->
+
+        <div class="nav-actions">
+
+
+            <!-- WISHLIST -->
+
+            <a
+                href="wishlist.html"
+                class="nav-icon">
+
+                <i class="fa-solid fa-heart"></i>
+
+                <span
+                    class="count"
+                    id="wishlistCount">
+
+                    0
+
+                </span>
+
+            </a>
+
+
+            <!-- CART -->
+
+            <a
+                href="cart.html"
+                class="nav-icon active-icon">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span
+                    class="count"
+                    id="cartCount">
+
+                    0
+
+                </span>
+
+            </a>
+
+
+            <!-- LOGIN -->
+
+            <a
+                href="login.html"
+                class="login-btn">
+
+                Login
+
+            </a>
+
+        </div>
+
     </div>
 
 </header>
 
-<!-- ==========================
-BREADCRUMB
-========================== -->
 
-<section class="breadcrumb">
-    Home /
-    <span>Shopping Cart</span>
-</section>
 
-<!-- ==========================
-SHOPPING CART
-========================== -->
+<!-- =====================================================
+     HERO
+===================================================== -->
 
-<section class="cart">
+<section class="cart-hero">
 
-    <h2>Your Shopping Cart</h2>
+    <div class="container">
 
-    <div class="cart-table">
 
-        <table>
+        <div class="breadcrumb">
 
-            <thead>
+            <a href="index.html">
+                Home
+            </a>
 
-                <tr>
-                    <th>Product</th>
-                    <th>Name</th>
-                    <th>Price</th>
-                    <th>Quantity</th>
-                    <th>Total</th>
-                    <th>Remove</th>
-                </tr>
+            <i class="fa-solid fa-chevron-right"></i>
 
-            </thead>
+            <span>
+                Cart
+            </span>
 
-            <tbody>
-
-                <!-- Product 1 -->
-
-                <tr>
-
-                    <td>
-                        <img src="images/laptop.jpg" alt="Laptop">
-                    </td>
-
-                    <td>
-                        HP Pavilion Laptop
-                    </td>
-
-                    <td>
-                        ₹54,999
-                    </td>
-
-                    <td>
-
-                        <div class="qty-box">
-
-                            <button>-</button>
-
-                            <input type="text" value="1">
-
-                            <button>+</button>
-
-                        </div>
-
-                    </td>
-
-                    <td>
-                        ₹54,999
-                    </td>
-
-                    <td>
-                        <button class="remove-btn">
-                            <i class="fa-solid fa-trash"></i>
-                        </button>
-                    </td>
-
-                </tr>
-
-                <!-- Product 2 -->
-
-                <tr>
-
-                    <td>
-                        <img src="images/headphone.jpg" alt="Headphones">
-                    </td>
-
-                    <td>
-                        Wireless Headphones
-                    </td>
-
-                    <td>
-                        ₹2,499
-                    </td>
-
-                    <td>
-
-                        <div class="qty-box">
-
-                            <button>-</button>
-
-                            <input type="text" value="2">
-
-                            <button>+</button>
-
-                        </div>
-
-                    </td>
-
-                    <td>
-                        ₹4,998
-                    </td>
-
-                    <td>
-
-                        <button class="remove-btn">
-                            <i class="fa-solid fa-trash"></i>
-                        </button>
-
-                    </td>
-
-                </tr>
-
-                <!-- Product 3 -->
-
-                <tr>
-
-                    <td>
-                        <img src="images/watch.jpg" alt="Smart Watch">
-                    </td>
-
-                    <td>
-                        Smart Watch
-                    </td>
-
-                    <td>
-                        ₹3,999
-                    </td>
-
-                    <td>
-
-                        <div class="qty-box">
-
-                            <button>-</button>
-
-                            <input type="text" value="1">
-
-                            <button>+</button>
-
-                        </div>
-
-                    </td>
-
-                    <td>
-                        ₹3,999
-                    </td>
-
-                    <td>
-
-                        <button class="remove-btn">
-                            <i class="fa-solid fa-trash"></i>
-                        </button>
-
-                    </td>
-
-                </tr>
-
-            </tbody>
-
-        </table>
-
-    </div>
-</section>
-<!-- ==========================
-COUPON & CART SUMMARY
-========================== -->
-
-<section class="cart-summary">
-
-    <div class="coupon">
-
-        <h3>Apply Coupon</h3>
-
-        <div class="coupon-box">
-            <input type="text" placeholder="Enter Coupon Code">
-            <button>Apply</button>
         </div>
 
-    </div>
 
-    <div class="summary">
+        <div class="cart-hero-icon">
 
-        <h3>Cart Summary</h3>
+            <i class="fa-solid fa-cart-shopping"></i>
 
-        <table>
+        </div>
 
-            <tr>
-                <td>Subtotal</td>
-                <td>₹63,996</td>
-            </tr>
 
-            <tr>
-                <td>Shipping</td>
-                <td>Free</td>
-            </tr>
+        <span class="small-title">
+            YOUR SHOPPING BAG
+        </span>
 
-            <tr>
-                <td>GST (18%)</td>
-                <td>₹11,519</td>
-            </tr>
 
-            <tr class="grand-total">
-                <td><strong>Total</strong></td>
-                <td><strong>₹75,515</strong></td>
-            </tr>
+        <h1>
+            Shopping Cart
+        </h1>
 
-        </table>
 
-        <a href="checkout.html" class="checkout-btn">
-            <i class="fa-solid fa-credit-card"></i>
-            Proceed to Checkout
-        </a>
-
-        <a href="products.html" class="continue-btn">
-            <i class="fa-solid fa-arrow-left"></i>
-            Continue Shopping
-        </a>
+        <p>
+            Review your selected products before
+            completing your purchase.
+        </p>
 
     </div>
 
 </section>
 
-<!-- ==========================
-NEWSLETTER
-========================== -->
 
-<section class="newsletter">
 
-    <h2>Subscribe to Our Newsletter</h2>
+<!-- =====================================================
+     CART SECTION
+===================================================== -->
 
-    <p>
-        Get exclusive offers, latest arrivals and exciting discounts directly in your inbox.
-    </p>
+<section class="cart-section">
 
-    <form>
+    <div class="container">
 
-        <input
-            type="email"
-            placeholder="Enter your email address"
-            required
-        >
 
-        <button type="submit">
-            Subscribe
-        </button>
+        <!-- =================================================
+             CART CONTENT
+        ================================================== -->
 
-    </form>
+        <div
+            class="cart-layout"
+            id="cartLayout">
 
-</section>
 
-<!-- ==========================
-FOOTER
-========================== -->
+            <!-- =================================================
+                 CART PRODUCTS
+            ================================================== -->
 
-<footer>
+            <div class="cart-products">
 
-    <div class="footer-container">
 
-        <div class="footer-box">
+                <div class="cart-products-header">
 
-            <h3>Swift Store</h3>
+                    <div>
+
+                        <h2>
+                            Your Items
+                        </h2>
+
+                        <p id="cartItemsText">
+                            0 items
+                        </p>
+
+                    </div>
+
+
+                    <button
+                        class="clear-cart-btn"
+                        id="clearCartBtn">
+
+                        <i class="fa-solid fa-trash"></i>
+
+                        Clear Cart
+
+                    </button>
+
+                </div>
+
+
+                <!-- PRODUCTS WILL BE INSERTED HERE -->
+
+                <div
+                    id="cartItems"
+                    class="cart-items">
+
+                </div>
+
+
+                <!-- CONTINUE SHOPPING -->
+
+                <a
+                    href="products.html"
+                    class="continue-shopping">
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                    Continue Shopping
+
+                </a>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 ORDER SUMMARY
+            ================================================== -->
+
+            <aside class="order-summary">
+
+
+                <h2>
+                    Order Summary
+                </h2>
+
+
+                <!-- SUBTOTAL -->
+
+                <div class="summary-row">
+
+                    <span>
+                        Subtotal
+                    </span>
+
+                    <strong id="subtotal">
+                        ₹0
+                    </strong>
+
+                </div>
+
+
+                <!-- DISCOUNT -->
+
+                <div
+                    class="summary-row discount-row"
+                    id="discountRow">
+
+                    <span>
+                        Discount
+                    </span>
+
+                    <strong id="discount">
+                        -₹0
+                    </strong>
+
+                </div>
+
+
+                <!-- DELIVERY -->
+
+                <div class="summary-row">
+
+                    <span>
+                        Delivery
+                    </span>
+
+                    <strong id="delivery">
+                        ₹0
+                    </strong>
+
+                </div>
+
+
+                <!-- GST -->
+
+                <div class="summary-row">
+
+                    <span>
+                        GST (18%)
+                    </span>
+
+                    <strong id="gst">
+                        ₹0
+                    </strong>
+
+                </div>
+
+
+                <div class="summary-divider"></div>
+
+
+                <!-- TOTAL -->
+
+                <div class="total-row">
+
+                    <span>
+                        Total
+                    </span>
+
+                    <strong id="grandTotal">
+                        ₹0
+                    </strong>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     COUPON
+                ================================================== -->
+
+                <div class="coupon-section">
+
+                    <label>
+                        Have a coupon?
+                    </label>
+
+
+                    <div class="coupon-box">
+
+                        <input
+                            type="text"
+                            id="couponInput"
+                            placeholder="Enter code">
+
+
+                        <button
+                            id="applyCoupon">
+
+                            Apply
+
+                        </button>
+
+                    </div>
+
+
+                    <p
+                        class="coupon-message"
+                        id="couponMessage">
+
+                    </p>
+
+
+                    <div class="coupon-hint">
+
+                        Try:
+                        <strong>SWIFT10</strong>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     CHECKOUT
+                ================================================== -->
+
+                <button
+                    class="checkout-btn"
+                    id="checkoutBtn">
+
+                    Proceed to Checkout
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+
+                <!-- PAYMENT -->
+
+                <div class="secure-payment">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <div>
+
+                        <strong>
+                            Secure Checkout
+                        </strong>
+
+                        <span>
+                            Your payment information is protected.
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PAYMENT METHODS -->
+
+                <div class="payment-methods">
+
+                    <span>
+                        We accept
+                    </span>
+
+                    <div>
+
+                        <i class="fa-brands fa-cc-visa"></i>
+
+                        <i class="fa-brands fa-cc-mastercard"></i>
+
+                        <i class="fa-brands fa-cc-paypal"></i>
+
+                        <i class="fa-solid fa-credit-card"></i>
+
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+
+
+        <!-- =================================================
+             EMPTY CART
+        ================================================== -->
+
+        <div
+            class="empty-cart"
+            id="emptyCart">
+
+
+            <div class="empty-cart-icon">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+            </div>
+
+
+            <h2>
+                Your cart is empty
+            </h2>
+
 
             <p>
-                Swift Store offers premium quality products at affordable prices.
-                Shop with confidence using our secure payment system and fast delivery service.
+
+                Looks like you haven't added
+                anything to your cart yet.
+
             </p>
 
-        </div>
 
-        <div class="footer-box">
+            <a
+                href="products.html"
+                class="shop-btn">
 
-            <h3>Quick Links</h3>
+                <i class="fa-solid fa-bag-shopping"></i>
 
-            <a href="index.html">Home</a>
-            <a href="products.html">Products</a>
-            <a href="cart.html">Cart</a>
-            <a href="about.html">About</a>
-            <a href="contact.html">Contact</a>
+                Start Shopping
 
-        </div>
-
-        <div class="footer-box">
-
-            <h3>Customer Service</h3>
-
-            <a href="#">Track Order</a>
-            <a href="#">Returns</a>
-            <a href="#">Privacy Policy</a>
-            <a href="#">Terms & Conditions</a>
-            <a href="#">Help Center</a>
+            </a>
 
         </div>
 
-        <div class="footer-box">
+    </div>
 
-            <h3>Contact Us</h3>
+</section>
 
-            <p><i class="fa-solid fa-location-dot"></i> Tirupati, Andhra Pradesh</p>
 
-            <p><i class="fa-solid fa-phone"></i> +91 9876543210</p>
 
-            <p><i class="fa-solid fa-envelope"></i> support@swiftstore.com</p>
+<!-- =====================================================
+     FOOTER
+===================================================== -->
 
-            <p><i class="fa-solid fa-clock"></i> Mon - Sat : 9:00 AM - 8:00 PM</p>
+<footer class="footer">
+
+    <div class="container">
+
+
+        <div class="footer-grid">
+
+
+            <!-- ABOUT -->
+
+            <div class="footer-about">
+
+                <a
+                    href="index.html"
+                    class="logo">
+
+                    Swift<span>Store</span>
+
+                </a>
+
+                <p>
+
+                    Your modern online shopping destination
+                    for electronics, fashion, audio and more.
+
+                </p>
+
+
+                <div class="social-icons">
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SHOP -->
+
+            <div>
+
+                <h3>
+                    Shop
+                </h3>
+
+                <a href="products.html">
+                    All Products
+                </a>
+
+                <a href="categories.html">
+                    Categories
+                </a>
+
+                <a href="wishlist.html">
+                    Wishlist
+                </a>
+
+                <a href="cart.html">
+                    Cart
+                </a>
+
+            </div>
+
+
+            <!-- COMPANY -->
+
+            <div>
+
+                <h3>
+                    Company
+                </h3>
+
+                <a href="about.html">
+                    About Us
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+                <a href="#">
+                    Privacy Policy
+                </a>
+
+                <a href="#">
+                    Terms
+                </a>
+
+            </div>
+
+
+            <!-- SUPPORT -->
+
+            <div>
+
+                <h3>
+                    Support
+                </h3>
+
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                    +91 9876543210
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    support@swiftstore.com
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Tirupati, Andhra Pradesh
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            © <span id="year"></span>
+            SwiftStore.
+            All Rights Reserved.
 
         </div>
 
@@ -369,15 +707,22 @@ FOOTER
 
 </footer>
 
-<!-- ==========================
-COPYRIGHT
-========================== -->
 
-<div class="copyright">
 
-    © 2026 Swift Store. All Rights Reserved.
+<!-- TOAST -->
+
+<div
+    class="toast"
+    id="toast">
 
 </div>
 
+
+
+<!-- STORE JS -->
+
+<script src="store.js"></script>
+
 </body>
+
 </html>

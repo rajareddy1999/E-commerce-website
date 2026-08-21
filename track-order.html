@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Track Order | SwiftStore</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link
+        rel="stylesheet"
+        href="track-order.css">
+
+</head>
+
+<body>
+
+
+<!-- =====================================================
+     TOP BAR
+===================================================== -->
+
+<div class="top-bar">
+
+    🚚 Free Shipping on Orders Above ₹999
+
+    <span>
+        | 🎁 Use Code <strong>SWIFT10</strong> & Save 10%
+    </span>
+
+</div>
+
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<header class="navbar">
+
+    <div class="nav-container">
+
+
+        <a
+            href="index.html"
+            class="logo">
+
+            Swift<span>Store</span>
+
+        </a>
+
+
+        <nav class="nav-links">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="products.html">
+                Products
+            </a>
+
+            <a href="categories.html">
+                Categories
+            </a>
+
+            <a href="orders.html">
+                My Orders
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+        </nav>
+
+
+        <div class="nav-actions">
+
+
+            <a href="wishlist.html">
+
+                <i class="fa-solid fa-heart"></i>
+
+            </a>
+
+
+            <a
+                href="cart.html"
+                class="cart-link">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span id="cartCount">
+                    0
+                </span>
+
+            </a>
+
+
+            <a href="profile.html">
+
+                <i class="fa-solid fa-user"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="tracking-hero">
+
+    <div class="container">
+
+
+        <div class="breadcrumb">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <i class="fa-solid fa-chevron-right"></i>
+
+            <span>
+                Track Order
+            </span>
+
+        </div>
+
+
+        <div class="hero-content">
+
+            <span>
+                DELIVERY TRACKING
+            </span>
+
+            <h1>
+                Track Your Order
+            </h1>
+
+            <p>
+                Enter your SwiftStore order ID
+                to see the latest delivery status.
+            </p>
+
+        </div>
+
+
+        <!-- SEARCH -->
+
+        <div class="tracking-search">
+
+            <div class="search-input">
+
+                <i class="fa-solid fa-box"></i>
+
+                <input
+                    type="text"
+                    id="orderSearch"
+                    placeholder="Enter Order ID e.g. SW12345678">
+
+            </div>
+
+
+            <button
+                id="trackButton">
+
+                <i class="fa-solid fa-location-crosshairs"></i>
+
+                Track Order
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     TRACKING MAIN
+===================================================== -->
+
+<main class="tracking-main">
+
+    <div class="container">
+
+
+        <!-- DEFAULT MESSAGE -->
+
+        <div
+            class="tracking-placeholder"
+            id="trackingPlaceholder">
+
+            <div class="placeholder-icon">
+
+                <i class="fa-solid fa-truck-fast"></i>
+
+            </div>
+
+            <h2>
+                Track your package
+            </h2>
+
+            <p>
+                Enter your order ID above to
+                view your delivery progress.
+            </p>
+
+        </div>
+
+
+        <!-- NOT FOUND -->
+
+        <div
+            class="tracking-error"
+            id="trackingError">
+
+            <div>
+
+                <i class="fa-solid fa-circle-exclamation"></i>
+
+            </div>
+
+            <h2>
+                Order Not Found
+            </h2>
+
+            <p>
+                We couldn't find an order with
+                that ID. Please check the order ID
+                and try again.
+            </p>
+
+        </div>
+
+
+        <!-- TRACKING CONTENT -->
+
+        <div
+            class="tracking-content"
+            id="trackingContent">
+
+
+            <!-- ORDER HEADER -->
+
+            <div class="tracking-header">
+
+                <div>
+
+                    <span>
+                        ORDER DETAILS
+                    </span>
+
+                    <h2 id="trackingOrderId">
+                        Order #SW00000000
+                    </h2>
+
+                    <p id="trackingOrderDate">
+                        Placed on
+                    </p>
+
+                </div>
+
+
+                <div
+                    class="current-status"
+                    id="currentStatus">
+
+                    Processing
+
+                </div>
+
+            </div>
+
+
+            <!-- DELIVERY CARD -->
+
+            <div class="delivery-card">
+
+                <div class="delivery-item">
+
+                    <i class="fa-solid fa-calendar-check"></i>
+
+                    <div>
+
+                        <span>
+                            Estimated Delivery
+                        </span>
+
+                        <strong id="deliveryDate">
+                            —
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="delivery-item">
+
+                    <i class="fa-solid fa-truck"></i>
+
+                    <div>
+
+                        <span>
+                            Delivery Partner
+                        </span>
+
+                        <strong>
+                            Swift Express
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="delivery-item">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <div>
+
+                        <span>
+                            Delivering To
+                        </span>
+
+                        <strong id="deliveryCity">
+                            —
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- TIMELINE -->
+
+            <section class="timeline-card">
+
+                <div class="section-heading">
+
+                    <span>
+                        DELIVERY STATUS
+                    </span>
+
+                    <h2>
+                        Order Progress
+                    </h2>
+
+                </div>
+
+
+                <div class="timeline">
+
+
+                    <!-- STEP 1 -->
+
+                    <div
+                        class="timeline-step"
+                        data-step="1">
+
+                        <div class="timeline-icon">
+
+                            <i class="fa-solid fa-clipboard-check"></i>
+
+                        </div>
+
+                        <div class="timeline-info">
+
+                            <h3>
+                                Order Placed
+                            </h3>
+
+                            <p>
+                                Your order has been
+                                successfully placed.
+                            </p>
+
+                            <span class="timeline-date">
+                                —
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- STEP 2 -->
+
+                    <div
+                        class="timeline-step"
+                        data-step="2">
+
+                        <div class="timeline-icon">
+
+                            <i class="fa-solid fa-box"></i>
+
+                        </div>
+
+                        <div class="timeline-info">
+
+                            <h3>
+                                Processing
+                            </h3>
+
+                            <p>
+                                Your order is being
+                                prepared.
+                            </p>
+
+                            <span class="timeline-date">
+                                —
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- STEP 3 -->
+
+                    <div
+                        class="timeline-step"
+                        data-step="3">
+
+                        <div class="timeline-icon">
+
+                            <i class="fa-solid fa-truck"></i>
+
+                        </div>
+
+                        <div class="timeline-info">
+
+                            <h3>
+                                Shipped
+                            </h3>
+
+                            <p>
+                                Your package is on
+                                its way.
+                            </p>
+
+                            <span class="timeline-date">
+                                —
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- STEP 4 -->
+
+                    <div
+                        class="timeline-step"
+                        data-step="4">
+
+                        <div class="timeline-icon">
+
+                            <i class="fa-solid fa-person-walking"></i>
+
+                        </div>
+
+                        <div class="timeline-info">
+
+                            <h3>
+                                Out for Delivery
+                            </h3>
+
+                            <p>
+                                Your package is out
+                                for delivery.
+                            </p>
+
+                            <span class="timeline-date">
+                                —
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- STEP 5 -->
+
+                    <div
+                        class="timeline-step"
+                        data-step="5">
+
+                        <div class="timeline-icon">
+
+                            <i class="fa-solid fa-house-circle-check"></i>
+
+                        </div>
+
+                        <div class="timeline-info">
+
+                            <h3>
+                                Delivered
+                            </h3>
+
+                            <p>
+                                Your order has been
+                                delivered successfully.
+                            </p>
+
+                            <span class="timeline-date">
+                                —
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- PRODUCTS -->
+
+            <section class="products-card">
+
+                <div class="section-heading">
+
+                    <span>
+                        YOUR ITEMS
+                    </span>
+
+                    <h2>
+                        Ordered Products
+                    </h2>
+
+                </div>
+
+
+                <div
+                    class="tracking-products"
+                    id="trackingProducts">
+                </div>
+
+            </section>
+
+
+            <!-- ADDRESS + TOTAL -->
+
+            <div class="bottom-grid">
+
+
+                <!-- ADDRESS -->
+
+                <section class="info-card">
+
+                    <div class="section-heading">
+
+                        <span>
+                            DELIVERY ADDRESS
+                        </span>
+
+                        <h2>
+                            Shipping Details
+                        </h2>
+
+                    </div>
+
+
+                    <div
+                        class="address-details"
+                        id="addressDetails">
+
+                    </div>
+
+                </section>
+
+
+                <!-- SUMMARY -->
+
+                <section class="info-card">
+
+                    <div class="section-heading">
+
+                        <span>
+                            PAYMENT
+                        </span>
+
+                        <h2>
+                            Order Summary
+                        </h2>
+
+                    </div>
+
+
+                    <div class="price-lines">
+
+                        <div>
+
+                            <span>
+                                Subtotal
+                            </span>
+
+                            <strong id="trackSubtotal">
+                                ₹0
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                Shipping
+                            </span>
+
+                            <strong id="trackShipping">
+                                FREE
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                GST
+                            </span>
+
+                            <strong id="trackGST">
+                                ₹0
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                Discount
+                            </span>
+
+                            <strong
+                                class="discount"
+                                id="trackDiscount">
+
+                                -₹0
+
+                            </strong>
+
+                        </div>
+
+
+                        <div class="price-total">
+
+                            <span>
+                                Total
+                            </span>
+
+                            <strong id="trackTotal">
+                                ₹0
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="payment-method">
+
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                        <span id="paymentMethod">
+                            Cash on Delivery
+                        </span>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+
+            <!-- ACTIONS -->
+
+            <div class="tracking-actions">
+
+                <a href="orders.html">
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                    Back to Orders
+
+                </a>
+
+
+                <a href="products.html">
+
+                    Continue Shopping
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</main>
+
+
+<!-- TOAST -->
+
+<div
+    class="toast"
+    id="trackingToast">
+</div>
+
+
+<script src="store.js"></script>
+
+</body>
+
+</html>

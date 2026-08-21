@@ -1,319 +1,350 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Swift Store</title>
 
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SwiftStore | Shop Smarter</title>
+
+    <!-- Google Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
 
     <!-- Font Awesome -->
-    <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
+
 </head>
-<script src="script.js"></script>
+
+
 <body>
 
-<!-- ================= TOP BAR ================= -->
+
+<!-- =====================================================
+     TOP BAR
+===================================================== -->
 
 <div class="top-bar">
-    🚚 Free Shipping on Orders Above ₹999 | 📞 +91 9876543210 
-</div>
 
-<!-- ================= HEADER ================= -->
-
-<header>
-
-    <div class="logo">
-        Swift<span>Store</span>
+    <div>
+        🚚 Free delivery on orders above ₹999
     </div>
 
-    <nav>
-
-        <a href="#">Home</a>
-        <a href="products.html">Products</a>
-        <a href="categories.html">Categories</a>
-        <a href="deals.html">Deals</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-
-    </nav>
-
-    <div class="search">
-
-    <input
-        type="text"
-        placeholder="Search Products"
-        aria-label="Search Products">
-
-    <button type="submit" aria-label="Search">
-        <i class="fa-solid fa-magnifying-glass"></i>
-    </button>
+    <div>
+        🎁 Use code <strong>SWIFT10</strong> for 10% OFF
+    </div>
 
 </div>
 
-    <div class="icons">
 
-        <i class="fa-regular fa-heart"></i>
 
-        <a href="cart.html">
-    <i class="fa-solid fa-cart-shopping"></i>
-</a>
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
 
-        <a href="login.html" class="login">
-            Login
+<header class="navbar">
+
+    <div class="nav-container">
+
+
+        <!-- LOGO -->
+
+        <a href="index.html"
+           class="logo">
+
+            Swift<span>Store</span>
+
         </a>
+
+
+        <!-- MOBILE MENU -->
+
+        <button
+            class="menu-btn"
+            id="menuBtn">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+
+        <!-- NAVIGATION -->
+
+        <nav
+            class="nav-links"
+            id="navLinks">
+
+            <a
+                href="index.html"
+                class="active">
+
+                Home
+
+            </a>
+
+            <a href="products.html">
+                Products
+            </a>
+
+            <a href="categories.html">
+                Categories
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+        </nav>
+
+
+        <!-- NAV ICONS -->
+
+        <div class="nav-actions">
+
+
+            <!-- Wishlist -->
+
+            <a
+                href="wishlist.html"
+                class="nav-icon">
+
+                <i class="fa-regular fa-heart"></i>
+
+                <span
+                    class="count"
+                    id="wishlistCount">
+
+                    0
+
+                </span>
+
+            </a>
+
+
+            <!-- Cart -->
+
+            <a
+                href="cart.html"
+                class="nav-icon">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span
+                    class="count"
+                    id="cartCount">
+
+                    0
+
+                </span>
+
+            </a>
+
+
+            <!-- Login -->
+
+            <a
+                href="login.html"
+                class="login-btn">
+
+                Login
+
+            </a>
+
+        </div>
 
     </div>
 
 </header>
 
-<!-- ================= HERO ================= -->
+
+
+<!-- =====================================================
+     HERO SECTION
+===================================================== -->
 
 <section class="hero">
 
-    <div class="left">
+    <div class="hero-container">
 
-        <h1>
 
-            Shop Smart
-            <br>
+        <!-- HERO TEXT -->
 
-            Shop Better
+        <div class="hero-content">
 
-        </h1>
+            <span class="hero-label">
 
-        <p>
+                ✨ NEW COLLECTION 2026
 
-            Discover premium quality products
-            at amazing prices.
+            </span>
 
-            Fast Delivery.
 
-            Easy Returns.
+            <h1>
 
-            Trusted Shopping.
+                Shop smarter.
 
-        </p>
+                <span>
+                    Live better.
+                </span>
 
-        <button>
+            </h1>
 
-            Shop Now
 
-        </button>
+            <p>
 
-    </div>
+                Discover premium electronics, fashion,
+                audio products and everyday essentials
+                at amazing prices.
 
-    <div class="right">
+            </p>
 
-        <img src="https://picsum.photos/600/450?shopping"
-             alt="Shopping">
 
-    </div>
+            <div class="hero-buttons">
 
-</section>
+                <a
+                    href="products.html"
+                    class="primary-btn">
 
-<!-- ================= CATEGORIES ================= -->
+                    Shop Now
 
-<section class="categories">
+                    <i class="fa-solid fa-arrow-right"></i>
 
-    <h2>
+                </a>
 
-        Shop By Categories
 
-    </h2>
+                <a
+                    href="categories.html"
+                    class="secondary-btn">
 
-    <div class="category-box">
+                    Explore Categories
 
-        <div class="card">
+                </a>
 
-            <img src="https://picsum.photos/300?mobile"
-                 alt="Mobile">
-
-            <h3>Mobiles</h3>
-
-        </div>
-
-        <div class="card">
-
-            <img src="https://picsum.photos/300?laptop"
-                 alt="Laptop">
-
-            <h3>Laptops</h3>
-
-        </div>
-
-        <div class="card">
-
-            <img src="https://picsum.photos/300?watch"
-                 alt="Watch">
-
-            <h3>Smart Watch</h3>
-
-        </div>
-
-        <div class="card">
-
-            <img src="https://picsum.photos/300?fashion"
-                 alt="Fashion">
-
-            <h3>Fashion</h3>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- Part 2 starts here -->
- <!-- ================= FEATURED PRODUCTS ================= -->
-
-<section class="products">
-
-    <h2>Featured Products</h2>
-
-    <div class="product-container">
-
-        <div class="product-card">
-
-            <span class="badge">Sale</span>
-
-            <img src="https://picsum.photos/300?phone" alt="Phone">
-
-            <h3>iPhone 15</h3>
-
-            <div class="stars">
-                ⭐⭐⭐⭐⭐
             </div>
 
-            <p class="price">
-                ₹79,999
-            </p>
 
-            <button>Add To Cart</button>
+            <!-- HERO STATS -->
 
-        </div>
+            <div class="hero-stats">
 
-        <div class="product-card">
 
-            <span class="badge">New</span>
+                <div class="stat">
 
-            <img src="https://picsum.photos/300?laptop" alt="Laptop">
+                    <strong>
+                        10K+
+                    </strong>
 
-            <h3>Gaming Laptop</h3>
+                    <span>
+                        Happy Customers
+                    </span>
 
-            <div class="stars">
-                ⭐⭐⭐⭐☆
+                </div>
+
+
+                <div class="stat">
+
+                    <strong>
+                        500+
+                    </strong>
+
+                    <span>
+                        Products
+                    </span>
+
+                </div>
+
+
+                <div class="stat">
+
+                    <strong>
+                        4.9★
+                    </strong>
+
+                    <span>
+                        Customer Rating
+                    </span>
+
+                </div>
+
             </div>
 
-            <p class="price">
-                ₹69,999
-            </p>
-
-            <button>Add To Cart</button>
-
         </div>
 
-        <div class="product-card">
 
-            <span class="badge">20% OFF</span>
 
-            <img src="https://picsum.photos/300?watch" alt="Watch">
+        <!-- HERO IMAGE -->
 
-            <h3>Smart Watch</h3>
+        <div class="hero-visual">
 
-            <div class="stars">
-                ⭐⭐⭐⭐⭐
+
+            <div class="hero-circle"></div>
+
+
+            <div class="hero-image-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1000&auto=format&fit=crop&q=85"
+                    alt="Shopping">
+
             </div>
 
-            <p class="price">
-                ₹3,999
-            </p>
 
-            <button>Add To Cart</button>
+            <!-- FLOATING CARD -->
 
-        </div>
+            <div class="floating-card sale-card">
 
-        <div class="product-card">
+                <div class="floating-icon">
 
-            <span class="badge">Best</span>
+                    <i class="fa-solid fa-bolt"></i>
 
-            <img src="https://picsum.photos/300?headphones" alt="Headphone">
+                </div>
 
-            <h3>Wireless Headphones</h3>
+                <div>
 
-            <div class="stars">
-                ⭐⭐⭐⭐☆
+                    <strong>
+                        Flash Sale
+                    </strong>
+
+                    <span>
+                        Up to 40% OFF
+                    </span>
+
+                </div>
+
             </div>
 
-            <p class="price">
-                ₹2,499
-            </p>
 
-            <button>Add To Cart</button>
+            <!-- FLOATING CARD -->
 
-        </div>
+            <div class="floating-card rating-card">
 
-    </div>
+                <i class="fa-solid fa-star"></i>
 
-</section>
+                <div>
 
-<!-- ================= NEW ARRIVALS ================= -->
+                    <strong>
+                        4.9 / 5
+                    </strong>
 
-<section class="products">
+                    <span>
+                        Excellent
+                    </span>
 
-    <h2>New Arrivals</h2>
+                </div>
 
-    <div class="product-container">
-
-        <div class="product-card">
-
-            <img src="https://picsum.photos/300?camera" alt="Camera">
-
-            <h3>DSLR Camera</h3>
-
-            <p class="price">₹42,999</p>
-
-            <button>Buy Now</button>
-
-        </div>
-
-        <div class="product-card">
-
-            <img src="https://picsum.photos/300?bag" alt="Bag">
-
-            <h3>Travel Bag</h3>
-
-            <p class="price">₹1,999</p>
-
-            <button>Buy Now</button>
-
-        </div>
-
-        <div class="product-card">
-
-            <img src="https://picsum.photos/300?shoes" alt="Shoes">
-
-            <h3>Sports Shoes</h3>
-
-            <p class="price">₹2,999</p>
-
-            <button>Buy Now</button>
-
-        </div>
-
-        <div class="product-card">
-
-            <img src="https://picsum.photos/300?keyboard" alt="Keyboard">
-
-            <h3>Mechanical Keyboard</h3>
-
-            <p class="price">₹4,999</p>
-
-            <button>Buy Now</button>
+            </div>
 
         </div>
 
@@ -321,84 +352,277 @@
 
 </section>
 
-<!-- ================= OFFER ================= -->
 
-<section class="offer">
 
-    <div class="offer-text">
+<!-- =====================================================
+     CATEGORY SECTION
+===================================================== -->
 
-        <h1>Summer Sale</h1>
+<section class="section">
 
-        <h2>Up To 50% OFF</h2>
+    <div class="container">
 
-        <p>
 
-            Grab your favourite products at unbelievable prices.
+        <div class="section-heading">
 
-            Limited Time Offer.
+            <div>
 
-        </p>
+                <span>
+                    EXPLORE
+                </span>
 
-        <button>Shop Deals</button>
+                <h2>
+                    Shop by Category
+                </h2>
 
-    </div>
+                <p>
+                    Find everything you need in one place.
+                </p>
 
-    <div class="offer-image">
+            </div>
 
-        <img src="https://picsum.photos/600/400?sale"
-             alt="Sale">
+
+            <a
+                href="categories.html"
+                class="view-link">
+
+                View All
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+
+
+        <div class="category-grid">
+
+
+            <!-- CATEGORY 1 -->
+
+            <a
+                href="products.html"
+                class="category-card">
+
+                <div class="category-icon blue">
+
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+
+                </div>
+
+                <h3>
+                    Electronics
+                </h3>
+
+                <p>
+                    Phones, laptops & gadgets
+                </p>
+
+                <i class="fa-solid fa-arrow-right card-arrow"></i>
+
+            </a>
+
+
+            <!-- CATEGORY 2 -->
+
+            <a
+                href="products.html"
+                class="category-card">
+
+                <div class="category-icon purple">
+
+                    <i class="fa-solid fa-headphones"></i>
+
+                </div>
+
+                <h3>
+                    Audio
+                </h3>
+
+                <p>
+                    Headphones & speakers
+                </p>
+
+                <i class="fa-solid fa-arrow-right card-arrow"></i>
+
+            </a>
+
+
+            <!-- CATEGORY 3 -->
+
+            <a
+                href="products.html"
+                class="category-card">
+
+                <div class="category-icon orange">
+
+                    <i class="fa-solid fa-shirt"></i>
+
+                </div>
+
+                <h3>
+                    Fashion
+                </h3>
+
+                <p>
+                    Modern everyday styles
+                </p>
+
+                <i class="fa-solid fa-arrow-right card-arrow"></i>
+
+            </a>
+
+
+            <!-- CATEGORY 4 -->
+
+            <a
+                href="products.html"
+                class="category-card">
+
+                <div class="category-icon green">
+
+                    <i class="fa-solid fa-house"></i>
+
+                </div>
+
+                <h3>
+                    Smart Home
+                </h3>
+
+                <p>
+                    Make your home smarter
+                </p>
+
+                <i class="fa-solid fa-arrow-right card-arrow"></i>
+
+            </a>
+
+        </div>
 
     </div>
 
 </section>
 
-<!-- ================= CUSTOMER REVIEWS ================= -->
 
-<section class="reviews">
 
-    <h2>Customer Reviews</h2>
+<!-- =====================================================
+     DEAL SECTION
+===================================================== -->
 
-    <div class="review-container">
+<section class="deal-section">
 
-        <div class="review-card">
+    <div class="container">
 
-            <h3>Rahul</h3>
 
-            <p>
-                ⭐⭐⭐⭐⭐
-            </p>
+        <div class="deal-box">
 
-            <p>
-                Amazing products and fast delivery.
-            </p>
 
-        </div>
+            <div class="deal-content">
 
-        <div class="review-card">
+                <span class="deal-label">
 
-            <h3>Priya</h3>
+                    ⚡ LIMITED TIME OFFER
 
-            <p>
-                ⭐⭐⭐⭐⭐
-            </p>
+                </span>
 
-            <p>
-                Excellent customer support.
-            </p>
 
-        </div>
+                <h2>
 
-        <div class="review-card">
+                    Mega Summer Sale
 
-            <h3>Kiran</h3>
+                </h2>
 
-            <p>
-                ⭐⭐⭐⭐☆
-            </p>
 
-            <p>
-                Great shopping experience.
-            </p>
+                <p>
+
+                    Get up to
+
+                    <strong>
+                        40% OFF
+                    </strong>
+
+                    on selected products.
+
+                </p>
+
+
+                <!-- COUNTDOWN -->
+
+                <div class="countdown">
+
+
+                    <div class="time-box">
+
+                        <strong id="days">
+                            00
+                        </strong>
+
+                        <span>
+                            Days
+                        </span>
+
+                    </div>
+
+
+                    <div class="time-box">
+
+                        <strong id="hours">
+                            00
+                        </strong>
+
+                        <span>
+                            Hours
+                        </span>
+
+                    </div>
+
+
+                    <div class="time-box">
+
+                        <strong id="minutes">
+                            00
+                        </strong>
+
+                        <span>
+                            Minutes
+                        </span>
+
+                    </div>
+
+
+                    <div class="time-box">
+
+                        <strong id="seconds">
+                            00
+                        </strong>
+
+                        <span>
+                            Seconds
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <a
+                    href="products.html"
+                    class="deal-btn">
+
+                    Shop Deals
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+
+            <div class="deal-decoration">
+
+                <i class="fa-solid fa-gift"></i>
+
+            </div>
 
         </div>
 
@@ -406,90 +630,393 @@
 
 </section>
 
-<!-- ================= NEWSLETTER ================= -->
+
+
+<!-- =====================================================
+     FEATURED PRODUCTS
+===================================================== -->
+
+<section class="section">
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+            <div>
+
+                <span>
+                    TRENDING NOW
+                </span>
+
+                <h2>
+                    Featured Products
+                </h2>
+
+                <p>
+                    Popular products our customers love.
+                </p>
+
+            </div>
+
+
+            <a
+                href="products.html"
+                class="view-link">
+
+                See All Products
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+
+
+        <!-- PRODUCT GRID -->
+
+        <div
+            class="product-grid"
+            id="featuredProducts">
+
+            <!-- JavaScript will insert products here -->
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     WHY SWIFTSTORE
+===================================================== -->
+
+<section class="why-section">
+
+    <div class="container">
+
+
+        <div class="section-heading center">
+
+            <span>
+                WHY SWIFTSTORE
+            </span>
+
+            <h2>
+                Shopping made simple
+            </h2>
+
+            <p>
+                Everything you need for a better shopping experience.
+            </p>
+
+        </div>
+
+
+        <div class="features-grid">
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+
+                    <i class="fa-solid fa-truck-fast"></i>
+
+                </div>
+
+                <h3>
+                    Fast Delivery
+                </h3>
+
+                <p>
+                    Get your products delivered quickly
+                    and safely to your doorstep.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                </div>
+
+                <h3>
+                    Secure Payments
+                </h3>
+
+                <p>
+                    Your payment information stays safe
+                    with secure checkout.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+
+                    <i class="fa-solid fa-rotate-left"></i>
+
+                </div>
+
+                <h3>
+                    Easy Returns
+                </h3>
+
+                <p>
+                    Simple returns and reliable customer
+                    support whenever you need it.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+
+                    <i class="fa-solid fa-headset"></i>
+
+                </div>
+
+                <h3>
+                    24/7 Support
+                </h3>
+
+                <p>
+                    Our support team is always ready
+                    to help you.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     NEWSLETTER
+===================================================== -->
 
 <section class="newsletter">
 
-    <h2>Subscribe to our Newsletter</h2>
+    <div class="container">
 
-    <p>
+        <div class="newsletter-box">
 
-        Get updates about new arrivals and exclusive offers.
 
-    </p>
+            <div>
 
-    <input type="email"
-           placeholder="Enter Your Email">
+                <span>
+                    STAY UPDATED
+                </span>
 
-    <button>
+                <h2>
+                    Get the good stuff first.
+                </h2>
 
-        Subscribe
+                <p>
+                    New products, exclusive deals and
+                    useful updates — no spam.
+                </p>
 
-    </button>
+            </div>
+
+
+            <form
+                id="newsletterForm">
+
+                <input
+                    type="email"
+                    placeholder="Enter your email"
+                    required>
+
+                <button
+                    type="submit">
+
+                    Subscribe
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
 
 </section>
 
-<!-- ================= FOOTER ================= -->
 
-<footer>
 
-    <div class="footer-box">
+<!-- =====================================================
+     FOOTER
+===================================================== -->
 
-        <h2>SwiftStore</h2>
+<footer class="footer">
 
-        <p>
+    <div class="container">
 
-            Your trusted online shopping destination.
 
-        </p>
+        <div class="footer-grid">
 
-    </div>
 
-    <div class="footer-box">
+            <!-- ABOUT -->
 
-        <h3>Quick Links</h3>
+            <div class="footer-about">
 
-        <a href="#">Home</a>
+                <a
+                    href="index.html"
+                    class="logo">
 
-        <a href="#">Products</a>
+                    Swift<span>Store</span>
 
-        <a href="#">About</a>
+                </a>
 
-        <a href="#">Contact</a>
+                <p>
 
-    </div>
+                    Your modern online shopping destination
+                    for electronics, fashion, audio and more.
 
-    <div class="footer-box">
+                </p>
 
-        <h3>Customer Service</h3>
 
-        <a href="#">Privacy Policy</a>
+                <div class="social-icons">
 
-        <a href="#">Returns</a>
+                    <a href="#">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
 
-        <a href="#">FAQ</a>
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
 
-    </div>
+                    <a href="#">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
 
-    <div class="footer-box">
+                    <a href="#">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
 
-        <h3>Follow Us</h3>
+                </div>
 
-        <a href="#">Facebook</a>
+            </div>
 
-        <a href="#">Instagram</a>
 
-        <a href="#">Twitter</a>
+            <!-- SHOP -->
+
+            <div>
+
+                <h3>
+                    Shop
+                </h3>
+
+                <a href="products.html">
+                    All Products
+                </a>
+
+                <a href="categories.html">
+                    Categories
+                </a>
+
+                <a href="wishlist.html">
+                    Wishlist
+                </a>
+
+                <a href="cart.html">
+                    Cart
+                </a>
+
+            </div>
+
+
+            <!-- COMPANY -->
+
+            <div>
+
+                <h3>
+                    Company
+                </h3>
+
+                <a href="about.html">
+                    About Us
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+                <a href="#">
+                    Privacy Policy
+                </a>
+
+                <a href="#">
+                    Terms
+                </a>
+
+            </div>
+
+
+            <!-- SUPPORT -->
+
+            <div>
+
+                <h3>
+                    Support
+                </h3>
+
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                    +91 9876543210
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    support@swiftstore.com
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Tirupati, Andhra Pradesh
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            © <span id="year"></span>
+            SwiftStore.
+            All Rights Reserved.
+
+        </div>
 
     </div>
 
 </footer>
 
-<div class="copyright">
 
-    © 2026 SwiftStore | All Rights Reserved.
 
-</div>
- 
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script src="store.js"></script>
+
 </body>
+
 </html>

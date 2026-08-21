@@ -1,297 +1,997 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us | Swift Store</title>
 
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | SwiftStore</title>
+
+
+    <!-- Google Font -->
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
 
     <!-- Font Awesome -->
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 
-    <link rel="stylesheet" href="contact.css">
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+
+    <!-- Contact CSS -->
+
+    <link
+        rel="stylesheet"
+        href="contact.css">
+
 </head>
-<script src="script.js"></script>
+
+
 <body>
 
-<!-- ================= TOP BAR ================= -->
+
+<!-- =====================================================
+     TOP BAR
+===================================================== -->
 
 <div class="top-bar">
-    🚚 Free Shipping on Orders Above ₹999 | 📞 +91 9876543210
+
+    <span>
+        🚚 Free Shipping on Orders Above ₹999
+    </span>
+
+    <span>
+        🎁 Use Code <strong>SWIFT10</strong> & Save 10%
+    </span>
+
 </div>
 
-<!-- ================= HEADER ================= -->
 
-<header>
 
-    <div class="logo">
-        Swift<span>Store</span>
-    </div>
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
 
-    <nav>
+<header class="navbar">
 
-        <a href="index.html">Home</a>
-        <a href="products.html">Products</a>
-        <a href="categories.html">Categories</a>
-        <a href="about.html">About</a>
-        <a href="contact.html" class="active">Contact</a>
+    <div class="nav-container">
 
-    </nav>
 
-    <div class="icons">
+        <!-- LOGO -->
 
-        <a href="wishlist.html">
-            <i class="fa-regular fa-heart"></i>
+        <a
+            href="index.html"
+            class="logo">
+
+            Swift<span>Store</span>
+
         </a>
 
-        <a href="cart.html">
-            <i class="fa-solid fa-cart-shopping"></i>
-            add to cart
-        </a>
 
-        <a href="login.html" class="login-btn">
-            Login
-        </a>
+        <!-- MOBILE MENU -->
+
+        <button
+            class="menu-btn"
+            id="menuBtn"
+            aria-label="Open menu">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+
+        <!-- NAV LINKS -->
+
+        <nav
+            class="nav-links"
+            id="navLinks">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="products.html">
+                Products
+            </a>
+
+            <a href="categories.html">
+                Categories
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+            <a
+                href="contact.html"
+                class="active">
+
+                Contact
+
+            </a>
+
+        </nav>
+
+
+        <!-- NAV ACTIONS -->
+
+        <div class="nav-actions">
+
+
+            <!-- WISHLIST -->
+
+            <a
+                href="wishlist.html"
+                class="nav-icon"
+                aria-label="Wishlist">
+
+                <i class="fa-solid fa-heart"></i>
+
+                <span
+                    class="count"
+                    id="wishlistCount">
+
+                    0
+
+                </span>
+
+            </a>
+
+
+            <!-- CART -->
+
+            <a
+                href="cart.html"
+                class="nav-icon"
+                aria-label="Cart">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span
+                    class="count"
+                    id="cartCount">
+
+                    0
+
+                </span>
+
+            </a>
+
+
+            <!-- LOGIN -->
+
+            <a
+                href="login.html"
+                class="login-btn">
+
+                Login
+
+            </a>
+
+        </div>
 
     </div>
 
 </header>
 
-<!-- ================= HERO ================= -->
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
 
 <section class="contact-hero">
 
-    <h1>Contact Us</h1>
+    <div class="container">
 
-    <p>
-        We'd love to hear from you. Contact us for any questions,
-        feedback, or support.
-    </p>
+
+        <div class="breadcrumb">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <i class="fa-solid fa-chevron-right"></i>
+
+            <span>
+                Contact
+            </span>
+
+        </div>
+
+
+        <div class="hero-content">
+
+            <span class="hero-label">
+                WE'RE HERE TO HELP
+            </span>
+
+
+            <h1>
+
+                Let's start a
+                <span>conversation.</span>
+
+            </h1>
+
+
+            <p>
+
+                Have a question about your order,
+                our products or anything else?
+                Our team is ready to help.
+
+            </p>
+
+        </div>
+
+    </div>
 
 </section>
 
-<!-- ================= CONTACT SECTION ================= -->
 
-<section class="contact-section">
 
-    <!-- Contact Information -->
+<!-- =====================================================
+     CONTACT INFORMATION
+===================================================== -->
 
-    <div class="contact-info">
+<section class="contact-info-section">
 
-        <h2>Get In Touch</h2>
+    <div class="container">
 
-        <p>
-            Our support team is available to help you with your shopping
-            experience. Feel free to reach out using the details below.
-        </p>
+        <div class="info-grid">
 
-        <div class="info-box">
 
-            <i class="fa-solid fa-location-dot"></i>
+            <!-- PHONE -->
 
-            <div>
+            <div class="info-card">
 
-                <h3>Address</h3>
+                <div class="info-icon">
 
-                <p>
-                    Tirupati, Andhra Pradesh, India
-                </p>
+                    <i class="fa-solid fa-phone"></i>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        CALL US
+                    </span>
+
+                    <h3>
+                        +91 9876543210
+                    </h3>
+
+                    <p>
+                        Mon - Sat, 9AM - 7PM
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- EMAIL -->
+
+            <div class="info-card">
+
+                <div class="info-icon">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        EMAIL US
+                    </span>
+
+                    <h3>
+                        support@swiftstore.com
+                    </h3>
+
+                    <p>
+                        We reply within 24 hours
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- LOCATION -->
+
+            <div class="info-card">
+
+                <div class="info-icon">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        VISIT US
+                    </span>
+
+                    <h3>
+                        Tirupati, Andhra Pradesh
+                    </h3>
+
+                    <p>
+                        India
+                    </p>
+
+                </div>
 
             </div>
 
         </div>
 
-        <div class="info-box">
+    </div>
 
-            <i class="fa-solid fa-phone"></i>
+</section>
+
+
+
+<!-- =====================================================
+     CONTACT MAIN
+===================================================== -->
+
+<section class="contact-main">
+
+    <div class="container">
+
+        <div class="contact-grid">
+
+
+            <!-- =================================================
+                 CONTACT FORM
+            ================================================== -->
+
+            <div class="form-card">
+
+
+                <div class="form-heading">
+
+                    <span class="section-label">
+                        SEND A MESSAGE
+                    </span>
+
+                    <h2>
+                        How can we help?
+                    </h2>
+
+                    <p>
+                        Fill out the form and we'll get
+                        back to you as soon as possible.
+                    </p>
+
+                </div>
+
+
+                <form
+                    id="contactForm"
+                    novalidate>
+
+
+                    <!-- NAME -->
+
+                    <div class="form-group">
+
+                        <label for="contactName">
+                            Full Name
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <i class="fa-regular fa-user"></i>
+
+                            <input
+                                type="text"
+                                id="contactName"
+                                name="name"
+                                placeholder="Enter your name"
+                                autocomplete="name">
+
+                        </div>
+
+                        <small
+                            class="field-error"
+                            id="nameError">
+                        </small>
+
+                    </div>
+
+
+
+                    <!-- EMAIL -->
+
+                    <div class="form-group">
+
+                        <label for="contactEmail">
+                            Email Address
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <i class="fa-regular fa-envelope"></i>
+
+                            <input
+                                type="email"
+                                id="contactEmail"
+                                name="email"
+                                placeholder="Enter your email"
+                                autocomplete="email">
+
+                        </div>
+
+                        <small
+                            class="field-error"
+                            id="emailError">
+                        </small>
+
+                    </div>
+
+
+
+                    <!-- SUBJECT -->
+
+                    <div class="form-group">
+
+                        <label for="contactSubject">
+                            Subject
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <i class="fa-solid fa-tag"></i>
+
+                            <input
+                                type="text"
+                                id="contactSubject"
+                                name="subject"
+                                placeholder="What is this about?">
+
+                        </div>
+
+                        <small
+                            class="field-error"
+                            id="subjectError">
+                        </small>
+
+                    </div>
+
+
+
+                    <!-- MESSAGE -->
+
+                    <div class="form-group">
+
+                        <label for="contactMessage">
+                            Message
+                        </label>
+
+                        <div class="input-wrapper textarea-wrapper">
+
+                            <i class="fa-regular fa-message"></i>
+
+                            <textarea
+                                id="contactMessage"
+                                name="message"
+                                rows="6"
+                                maxlength="500"
+                                placeholder="Write your message..."></textarea>
+
+                        </div>
+
+
+                        <div class="message-bottom">
+
+                            <small
+                                class="field-error"
+                                id="messageError">
+                            </small>
+
+                            <span
+                                id="characterCount">
+
+                                0 / 500
+
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- SUBMIT -->
+
+                    <button
+                        type="submit"
+                        class="submit-btn"
+                        id="submitContact">
+
+                        <span>
+                            Send Message
+                        </span>
+
+                        <i class="fa-solid fa-paper-plane"></i>
+
+                    </button>
+
+
+                    <div
+                        class="form-success"
+                        id="formSuccess">
+
+                        <i class="fa-solid fa-circle-check"></i>
+
+                        <span>
+                            Your message has been sent successfully!
+                        </span>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 MAP
+            ================================================== -->
+
+            <div class="map-card">
+
+
+                <div class="map-heading">
+
+                    <span class="section-label">
+                        FIND US
+                    </span>
+
+                    <h2>
+                        Visit SwiftStore
+                    </h2>
+
+                    <p>
+                        We're always happy to hear from you.
+                    </p>
+
+                </div>
+
+
+                <div class="map-wrapper">
+
+                    <iframe
+                        src="https://www.google.com/maps?q=Tirupati,Andhra+Pradesh,India&output=embed"
+                        loading="lazy"
+                        allowfullscreen
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="SwiftStore location">
+                    </iframe>
+
+                </div>
+
+
+                <div class="map-address">
+
+                    <div class="address-icon">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <strong>
+                            SwiftStore
+                        </strong>
+
+                        <p>
+                            Tirupati, Andhra Pradesh,
+                            India
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FAQ
+===================================================== -->
+
+<section class="faq-section">
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                FAQ
+            </span>
+
+            <h2>
+                Frequently Asked Questions
+            </h2>
+
+            <p>
+                Quick answers to common questions.
+            </p>
+
+        </div>
+
+
+        <div class="faq-list">
+
+
+            <!-- FAQ 1 -->
+
+            <div class="faq-item">
+
+                <button
+                    class="faq-question">
+
+                    <span>
+                        How can I track my order?
+                    </span>
+
+                    <i class="fa-solid fa-plus"></i>
+
+                </button>
+
+
+                <div class="faq-answer">
+
+                    <p>
+
+                        After your order is shipped,
+                        you'll receive tracking details
+                        through your registered contact
+                        information.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- FAQ 2 -->
+
+            <div class="faq-item">
+
+                <button
+                    class="faq-question">
+
+                    <span>
+                        What is your return policy?
+                    </span>
+
+                    <i class="fa-solid fa-plus"></i>
+
+                </button>
+
+
+                <div class="faq-answer">
+
+                    <p>
+
+                        Eligible products can be returned
+                        according to the return conditions
+                        shown during checkout.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- FAQ 3 -->
+
+            <div class="faq-item">
+
+                <button
+                    class="faq-question">
+
+                    <span>
+                        How long does delivery take?
+                    </span>
+
+                    <i class="fa-solid fa-plus"></i>
+
+                </button>
+
+
+                <div class="faq-answer">
+
+                    <p>
+
+                        Delivery time depends on your
+                        location and the product. You'll
+                        receive an estimated delivery date
+                        during checkout.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- FAQ 4 -->
+
+            <div class="faq-item">
+
+                <button
+                    class="faq-question">
+
+                    <span>
+                        How can I contact support?
+                    </span>
+
+                    <i class="fa-solid fa-plus"></i>
+
+                </button>
+
+
+                <div class="faq-answer">
+
+                    <p>
+
+                        You can contact us using the form
+                        above or email
+                        support@swiftstore.com.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CTA
+===================================================== -->
+
+<section class="contact-cta">
+
+    <div class="container">
+
+        <div class="cta-inner">
 
             <div>
 
-                <h3>Phone</h3>
+                <span>
+                    NEED SOMETHING?
+                </span>
+
+                <h2>
+                    Explore our products.
+                </h2>
+
+            </div>
+
+
+            <a
+                href="products.html"
+                class="cta-btn">
+
+                Shop Now
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+
+            <div class="footer-about">
+
+                <a
+                    href="index.html"
+                    class="logo">
+
+                    Swift<span>Store</span>
+
+                </a>
+
 
                 <p>
+
+                    Your modern online shopping
+                    destination for electronics,
+                    fashion, audio and more.
+
+                </p>
+
+
+                <div class="social-icons">
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    Shop
+                </h3>
+
+                <a href="products.html">
+                    Products
+                </a>
+
+                <a href="categories.html">
+                    Categories
+                </a>
+
+                <a href="wishlist.html">
+                    Wishlist
+                </a>
+
+                <a href="cart.html">
+                    Cart
+                </a>
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    Company
+                </h3>
+
+                <a href="about.html">
+                    About Us
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+                <a href="#">
+                    Privacy Policy
+                </a>
+
+                <a href="#">
+                    Terms
+                </a>
+
+            </div>
+
+
+            <div>
+
+                <h3>
+                    Support
+                </h3>
+
+                <p>
+                    <i class="fa-solid fa-phone"></i>
                     +91 9876543210
                 </p>
 
-            </div>
-
-        </div>
-
-        <div class="info-box">
-
-            <i class="fa-solid fa-envelope"></i>
-
-            <div>
-
-                <h3>Email</h3>
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    support@swiftstore.com
+                </p>
 
                 <p>
-                    support@swiftstore.com
+                    <i class="fa-solid fa-location-dot"></i>
+                    Tirupati, Andhra Pradesh
                 </p>
 
             </div>
 
         </div>
 
-        <div class="social-icons">
 
-            <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <div class="copyright">
 
-            <a href="#"><i class="fab fa-instagram"></i></a>
-
-            <a href="#"><i class="fab fa-twitter"></i></a>
-
-            <a href="#"><i class="fab fa-linkedin"></i></a>
+            © <span id="year"></span>
+            SwiftStore.
+            All Rights Reserved.
 
         </div>
-
-    </div>
-
-    <!-- Contact Form -->
-
-    <div class="contact-form">
-
-        <h2>Send Message</h2>
-
-        <form id="contactForm">
-
-            <input
-                type="text"
-                id="name"
-                placeholder="Full Name"
-                required>
-
-            <input
-                type="email"
-                id="email"
-                placeholder="Email Address"
-                required>
-
-            <input
-                type="text"
-                id="subject"
-                placeholder="Subject"
-                required>
-
-            <textarea
-                id="message"
-                rows="6"
-                placeholder="Write your message..."
-                required></textarea>
-
-            <button type="submit">
-                Send Message
-            </button>
-
-        </form>
-
-    </div>
-
-</section>
-
-<!-- ================= GOOGLE MAP ================= -->
-
-<section class="map-section">
-
-    <h2>Find Us</h2>
-
-    <iframe
-        src="https://www.google.com/maps?q=Tirupati,Andhra%20Pradesh&output=embed"
-        allowfullscreen=""
-        loading="lazy"
-        referrerpolicy="no-referrer-when-downgrade">
-    </iframe>
-
-</section>
-
-<!-- ================= NEWSLETTER ================= -->
-
-<section class="newsletter">
-
-    <h2>Subscribe to Our Newsletter</h2>
-
-    <p>
-        Get updates on new products, exclusive offers, and exciting discounts.
-    </p>
-
-    <form>
-
-        <input
-            type="email"
-            placeholder="Enter your email"
-            required>
-
-        <button type="submit">
-            Subscribe
-        </button>
-
-    </form>
-
-</section>
-
-<!-- ================= FOOTER ================= -->
-
-<footer>
-
-    <div class="footer-box">
-
-        <h2>SwiftStore</h2>
-
-        <p>
-            Your trusted online shopping destination with quality products,
-            secure payments, and fast delivery.
-        </p>
-
-    </div>
-
-    <div class="footer-box">
-
-        <h3>Quick Links</h3>
-
-        <a href="index.html">Home</a>
-        <a href="products.html">Products</a>
-        <a href="categories.html">Categories</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-
-    </div>
-
-    <div class="footer-box">
-
-        <h3>Customer Service</h3>
-
-        <a href="#">Privacy Policy</a>
-        <a href="#">Returns</a>
-        <a href="#">FAQ</a>
-        <a href="#">Terms & Conditions</a>
-
-    </div>
-
-    <div class="footer-box">
-
-        <h3>Follow Us</h3>
-
-        <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
-        <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
-        <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
-        <a href="#"><i class="fab fa-linkedin"></i> LinkedIn</a>
 
     </div>
 
 </footer>
 
-<!-- ================= COPYRIGHT ================= -->
 
-<div class="copyright">
 
-    © 2026 SwiftStore | All Rights Reserved.
+<!-- =====================================================
+     TOAST
+===================================================== -->
 
+<div
+    class="toast"
+    id="toast">
 </div>
 
-<script src="contact.js"></script>
+
+
+<!-- SHARED JAVASCRIPT -->
+
+<script src="store.js"></script>
+
 
 </body>
+
 </html>
